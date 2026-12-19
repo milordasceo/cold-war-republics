@@ -18,10 +18,12 @@ The primary interaction space between republics is a **buffer (grey) zone**. Thi
 - Buffer width: configurable 800–1500 m.
 - Both sides can build in the buffer.
 - Neighbor can stop construction on their half (basic function available from start, upgradable).
-- 2–4 fixed customs points in the middle.
+- 2–4 fixed customs points in the middle. Effective patrols require a physical road connecting them.
 - Full visibility inside buffer; 200 m baseline beyond buffer into neighbor core; further via recon.
-- Border can be moved closer via diplomacy or sustained pressure.
-- Escalation starts with blocking, then capture.
-- Illegal routes are intentionally powerful and discoverable.
+- **Border movement**:
+  - Diplomacy: once every 3 in-game months, stepwise proposal for neighbor approval.
+  - Military: capture + repair customs point + build strongpoint on neighbor side → 50% control around that point; further infrastructure for remaining 50%. Full control grants 500 m visibility from the new border.
+- Escalation starts with blocking, then capture (workers do not actively resist under arms at this stage).
+- Illegal routes balanced only by high cost and detection chance; consequences are player-defined.
 
 See individual files for details and open questions.
