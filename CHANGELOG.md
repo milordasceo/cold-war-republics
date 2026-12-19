@@ -10,6 +10,7 @@ Newest entries at the top.
   - Each major system gets a folder with a main `README.md` (overview + links) and separate files for specific features/mechanics.
 - **Decision**: Maintain this `CHANGELOG.md` as the single source of truth for decisions and changes.
 - **Rationale**: Better scalability as the design grows; easier to navigate individual mechanics; aligns with studio documentation practices.
+- **Status**: Migration started. `docs/borders/`, `docs/vision/`, `docs/multiplayer/`, and `docs/bots/` created with content. Old flat files remain temporarily for reference.
 
 ### Borders & Buffer Zone (current model)
 - Buffer zone: configurable 800–1500 m.
