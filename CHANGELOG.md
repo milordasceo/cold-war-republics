@@ -3,6 +3,30 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-19 (evening)
+
+### Border Movement — refined
+- **Diplomacy**: Once every 3 in-game months a player may propose a stepwise border redesignation via diplomatic channel for neighbor approval. Only incremental moves.
+- **Military**: Must capture a customs point, repair it, and build a strongpoint on neighbor territory. Grants 50% control of neighbor territory around that customs point. Additional military infrastructure required for the remaining 50%.
+- **Outcome**: Full control around the customs point + 500 m visibility from the new border.
+- **Rationale**: Makes both paths concrete, measurable, and gradual.
+
+### Conflict Escalation — capture clarification
+- Blocking remains as previously defined.
+- Capture does not involve active resistance from workers under armed pressure at this stage.
+- Hostage/coercion mechanics deferred to later design.
+- **Rationale**: Keeps early implementation realistic without premature complex social simulation.
+
+### Customs & Patrols
+- Effective patrols require a physical road connecting all customs points.
+- Upgrades are primarily vehicle fleet changes + increased personnel.
+- **Rationale**: Ties border control to infrastructure investment, consistent with the logistics focus of the game.
+
+### Illegal Routes — balance
+- Balance only through high construction cost/time and detection chance.
+- Consequences upon discovery are player-defined (no automatic hard penalties).
+- **Rationale**: Preserves player agency and avoids overly punitive automatic systems.
+
 ## 2026-12-19
 
 ### Documentation Structure
