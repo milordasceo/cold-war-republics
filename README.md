@@ -31,7 +31,8 @@ Documentation is organized into thematic folders. Each folder contains a main `R
 | [docs/progression/](docs/progression/) | Goals, win conditions |
 | [docs/glossary.md](docs/glossary.md) | Terms |
 
-**Decision log**: [CHANGELOG.md](CHANGELOG.md)
+**Decision log**: [CHANGELOG.md](CHANGELOG.md)  
+**Open questions roadmap**: [docs/roadmap-questions.md](docs/roadmap-questions.md)
 
 ## Principles
 
@@ -46,7 +47,8 @@ After each design discussion:
 1. Update relevant feature files and the folder’s main README.
 2. Update higher-level docs (vision, core loop, etc.) if the change affects them.
 3. Add an entry to `CHANGELOG.md`.
-4. Update this README only if the overall structure or pitch changes.
+4. Update the roadmap questions file.
+5. Update this README only if the overall structure or pitch changes.
 
 ---
 
