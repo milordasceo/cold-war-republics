@@ -1,0 +1,38 @@
+# Decision & Change Log
+
+This file records significant design decisions, changes, and rationale.
+Newest entries at the top.
+
+## 2026-12-19
+
+### Documentation Structure
+- **Decision**: Move from flat `docs/*.md` to thematic folders.
+  - Each major system gets a folder with a main `README.md` (overview + links) and separate files for specific features/mechanics.
+- **Decision**: Maintain this `CHANGELOG.md` as the single source of truth for decisions and changes.
+- **Rationale**: Better scalability as the design grows; easier to navigate individual mechanics; aligns with studio documentation practices.
+
+### Borders & Buffer Zone (current model)
+- Buffer zone: configurable 800–1500 m.
+- Both sides can build in the buffer.
+- Neighbor can stop construction on their half via customs/border forces (starts basic, upgradable).
+- Customs: 2–4 fixed points in the middle.
+- Visibility: full in buffer; 200 m baseline beyond buffer into neighbor territory; further only via reconnaissance.
+- Border can be pushed closer via diplomacy (border designation) or military/pressure.
+- Escalation realism: first blocking (logistical, energy, administrative), then capture/control.
+- Illegal routes (paths, tunnels) are allowed and intentionally impactful; discovery is part of the game.
+- Border forces / customs functionality available automatically at start, significantly upgradable later.
+
+### Multiplayer Structure
+- Core match: 5 slots (3 humans + 2 bots).
+- Global layer: 25–35 players across 5–7 parallel matches.
+- Connection between matches: to be decided (independent + ranking, shared market, bloc linkage, or hybrid).
+
+### Bots
+- Receive randomized resources.
+- Develop according to priority model (needs → export → security/military according to personality).
+- Can act moderately aggressively.
+- Aggression/competence can be varied at generation.
+
+---
+
+*Future entries should include date, decision/change, and short rationale.*
