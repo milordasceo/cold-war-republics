@@ -6,7 +6,7 @@ Questions are asked one at a time. After each answer the file and related docs a
 
 ## Status
 
-- [ ] Economy & Logistics under border pressure
+- [x] Economy & Logistics under border pressure
 - [ ] Citizens, jobs, and loyalty
 - [ ] Bot personalities and decision-making
 - [ ] Global meta-layer coupling
@@ -18,16 +18,15 @@ Questions are asked one at a time. After each answer the file and related docs a
 
 ## 1. Economy & Logistics under border pressure
 
-**Proposal (based on current docs):**
+**Decision (2026-12-19):**
 
-Production chains and transport remain the core skill expression (see Vision pillars). However, because a neighbor can block approaches to customs or capture buffer sections, the player must be able to:
-- Quickly reroute material flows when a customs point or connecting road is blocked.
-- Maintain internal stockpiles that can sustain key industries for a defined period (e.g. 1–3 in-game months) without external trade.
-- Prioritize critical resources (fuel, food, construction materials) in Distribution Offices when under pressure.
+For the first **1–3 in-game years** there is no possibility to change relations or conduct resource exchange/purchase with neighbors through customs. If the player did not prepare internal stockpiles and self-sufficiency — they are late. This creates strong early pressure to build resilient logistics before external trade becomes available.
 
-Question: Should the game provide explicit tools for rapid rerouting and priority stockpiles, or should the player rely purely on manual reorganization of lines and storage as in classic WRSR?
+Additionally, a **very expensive helicopter airlift** option exists for emergency resource deliveries (bypassing customs and ground routes). High cost makes it a last-resort tool rather than a regular supply method.
 
-**Status:** Open
+No special “rapid rerouting tools” beyond classic manual reorganization. The early trade lock itself is the main pressure mechanism.
+
+**Status:** Decided
 
 ---
 
