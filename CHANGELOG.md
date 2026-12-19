@@ -3,6 +3,16 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-19 (late evening)
+
+### Citizens — fixed workplaces and loyalty
+- Fixed (assigned) workplaces are desirable, provided they do not significantly hurt performance.
+- Loyalty is primarily driven by living standards (and ideology).
+- Neighbor influence on loyalty is **conditional only**: felt when a tourist agreement exists with that neighbor, or when the neighbor conducts active propaganda.
+- No automatic loyalty pressure from simply sharing a border.
+- Hostage/coercion mechanics remain deferred.
+- **Rationale**: Addresses WRSR worker complaints while keeping systems performant and making cross-border social influence an active choice rather than a passive penalty.
+
 ## 2026-12-19 (late evening, corrected)
 
 ### Economy — early-game fixed trade relations
