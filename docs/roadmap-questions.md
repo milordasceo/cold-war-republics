@@ -7,7 +7,7 @@ Questions are asked one at a time. After each answer the file and related docs a
 ## Status
 
 - [x] Economy & Logistics under border pressure
-- [ ] Citizens, jobs, and loyalty
+- [x] Citizens, jobs, and loyalty
 - [ ] Bot personalities and decision-making
 - [ ] Global meta-layer coupling
 - [ ] Victory conditions
@@ -32,13 +32,17 @@ No special “rapid rerouting tools” beyond classic manual reorganization.
 
 ## 2. Citizens, jobs, and loyalty
 
-**Proposal:**
+**Decision (2026-12-19):**
 
-To improve on WRSR complaints about teleporting workers and no fixed jobs, offer an optional “assigned workplace” system. Loyalty (influenced by living standards, ideology, and neighbor pressure) affects productivity and the chance of internal dissent or emigration. Hostage/coercion mechanics remain deferred.
+Fixed (assigned) workplaces are desirable, provided they do not significantly hurt performance. The system should be implemented carefully with this constraint in mind.
 
-Question: Do we introduce optional fixed workplaces from the start, or keep the flexible WRSR-style system and only add loyalty as a modifier?
+Loyalty is primarily driven by living standards (and ideology). Neighbor influence on loyalty is **not automatic**. It is felt only when:
+- a tourist agreement exists with that neighbor, or
+- the neighbor is conducting active propaganda toward your citizens.
 
-**Status:** Open
+Hostage/coercion mechanics remain deferred.
+
+**Status:** Decided
 
 ---
 
