@@ -18,13 +18,13 @@ Questions are asked one at a time. After each answer the file and related docs a
 
 ## 1. Economy & Logistics under border pressure
 
-**Decision (2026-12-19):**
+**Decision (corrected 2026-12-19):**
 
-For the first **1–3 in-game years** there is no possibility to change relations or conduct resource exchange/purchase with neighbors through customs. If the player did not prepare internal stockpiles and self-sufficiency — they are late. This creates strong early pressure to build resilient logistics before external trade becomes available.
+For the first **1–3 in-game years** trade with neighbors through customs exists and functions normally, but **relations and exchange terms cannot be changed**. Whatever trade conditions exist at the start remain fixed. If the player did not prepare favorable flows or internal buffers early — they are late.
 
 Additionally, a **very expensive helicopter airlift** option exists for emergency resource deliveries (bypassing customs and ground routes). High cost makes it a last-resort tool rather than a regular supply method.
 
-No special “rapid rerouting tools” beyond classic manual reorganization. The early trade lock itself is the main pressure mechanism.
+No special “rapid rerouting tools” beyond classic manual reorganization.
 
 **Status:** Decided
 
