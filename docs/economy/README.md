@@ -2,31 +2,31 @@
 
 ## Overview
 
-Planned-economy production chains and transport remain the core skill expression. Border pressure and limited early trade force the player to build resilient internal logistics.
+Planned-economy production chains and transport remain the core skill expression. Border pressure and fixed early trade terms force the player to plan carefully.
 
 ## Key Rules
 
-### Early-Game Trade Lock
+### Early-Game Fixed Trade Relations
 
-For the first **1–3 in-game years** there is **no possibility** to change relations or conduct resource exchange/purchase with neighbors through customs.
+For the first **1–3 in-game years** trade with neighbors through customs **exists and functions**, but **relations and exchange terms cannot be changed**.
 
-- If the player did not prepare internal stockpiles and self-sufficiency, they are late.
-- This is the primary early pressure mechanism. No special “rapid rerouting” tools beyond classic manual reorganization of lines and storage.
+- What is available at the start remains fixed for this period.
+- If the player did not arrange favorable trade flows or internal preparation early, they are late.
+- After the period ends, normal ability to negotiate and alter trade relations becomes available.
 
 ### Helicopter Airlift
 
 A **very expensive** emergency option exists for delivering resources by helicopter (bypasses customs and ground routes).
 
 - High cost makes it a last-resort tool, not a regular supply method.
-- Useful when ground access is blocked or during the early trade lock.
 
 ## Related Documents
 
-- Borders (buffer, customs, illegal routes) directly affect what can be imported/exported once trade opens.
+- Borders (buffer, customs, illegal routes) directly affect physical access even while trade terms are fixed.
 - See `docs/borders/` for blocking and control mechanics that impact logistics.
 
 ## Open Questions
 
-- Exact duration of the trade lock (1, 2 or 3 years — configurable?).
+- Exact duration of the fixed-relations period (1, 2 or 3 years — configurable?).
+- What exactly is locked: prices, allowed goods, volume limits, or diplomatic stance?
 - Precise cost formula for helicopter airlifts.
-- Whether internal stockpile targets are soft recommendations or hard requirements for certain industries.
