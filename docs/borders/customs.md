@@ -9,11 +9,22 @@
 ## Border Forces / Customs Functionality
 
 - Basic functionality is available **automatically at game start**.
-- It can be significantly upgraded later (personnel, equipment, technology, intelligence support, automation).
 - Primary early use: stopping unwanted construction on your half of the buffer (logistical/administrative block).
+
+### Patrols
+
+Effective patrolling requires a **physical road connecting all customs points**. Without this road, patrol coverage and response are significantly reduced or unavailable.
+
+### Upgrades
+
+Upgrades focus on:
+- Changing the vehicle fleet (from basic to armored/specialized).
+- Increasing personnel numbers.
+
+These improve coverage, reaction speed, and detection chance against illegal routes and sabotage.
 
 ## Open Questions
 
-- Exact upgrade tree and costs.
-- Whether customs capacity (throughput) is a limited resource that must be managed.
-- Interaction with illegal routes and sabotage.
+- Exact upgrade tree, costs, and numerical effects.
+- Whether customs throughput is a limited resource.
+- Detailed interaction rules with illegal routes.
