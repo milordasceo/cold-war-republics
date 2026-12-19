@@ -3,14 +3,13 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
-## 2026-12-19 (late evening)
+## 2026-12-19 (late evening, corrected)
 
-### Economy — early-game trade lock
-- For the first **1–3 in-game years** there is no possibility to change relations or conduct resource exchange/purchase with neighbors through customs.
-- If the player did not prepare internal stockpiles and self-sufficiency — they are late.
+### Economy — early-game fixed trade relations
+- For the first **1–3 in-game years** trade with neighbors through customs **exists and functions**, but **relations and exchange terms cannot be changed**.
+- Whatever conditions exist at the start remain fixed. If the player did not prepare favorable flows early — they are late.
 - A **very expensive helicopter airlift** option exists for emergency deliveries (bypasses ground routes and customs).
-- No special rapid-rerouting tools; classic manual reorganization remains.
-- **Rationale**: Creates strong early pressure to build resilient internal logistics before external trade opens. Helicopter airlift is a costly last resort rather than a regular method.
+- **Rationale**: Creates early pressure to plan trade and internal logistics carefully while still allowing actual resource exchange. Helicopter airlift is a costly last resort.
 
 ## 2026-12-19 (evening)
 
