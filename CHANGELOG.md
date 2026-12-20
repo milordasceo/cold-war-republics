@@ -5,6 +5,11 @@ Newest entries at the top.
 
 ## 2026-12-20 (late evening)
 
+### Match start system (proposed)
+- Proposed Call of War-style start: matches begin once a minimum number of human players join; remaining slots filled by bots; limited late-join window after start; inactive players replaced by bots.
+- **Status**: Under discussion.
+- **Rationale**: Avoids long waiting times for full lobbies while still allowing a living multiplayer experience.
+
 ### Territory size options
 - Two choices when joining a match:
   - **Medium**: 50% smaller than a standard *Workers & Resources: Soviet Republic* map.
