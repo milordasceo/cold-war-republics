@@ -3,6 +3,14 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-20 (late evening)
+
+### Multiplayer — global layer cancelled
+- The shared-world / multi-region meta-layer is **cancelled**.
+- Focus shifts to a single match that can support more than 5 participants.
+- Fair positioning (no systematic center advantage) and conscious bloc membership remain important.
+- **Rationale**: Simplifies the design while still allowing complex diplomacy and border interaction through a larger player count on one map.
+
 ## 2026-12-20 (evening)
 
 ### Multiplayer foundations — revised
