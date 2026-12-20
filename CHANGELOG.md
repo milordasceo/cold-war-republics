@@ -3,12 +3,18 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
-## 2026-12-20 (late evening)
+## 2026-12-21
 
-### Match start system (proposed)
-- Proposed Call of War-style start: matches begin once a minimum number of human players join; remaining slots filled by bots; limited late-join window after start; inactive players replaced by bots.
-- **Status**: Under discussion.
-- **Rationale**: Avoids long waiting times for full lobbies while still allowing a living multiplayer experience.
+### Match start & time rules
+- A match starts as soon as **at least 3 human players** have joined.
+- Time begins running immediately for those players.
+- **Time cannot be accelerated or paused.**
+- **1 real-life day = 6 in-game months.**
+- Additional players can join within the next **5 real days** after the match starts (if free slots remain).
+- Remaining empty slots are filled by bots.
+- **Rationale**: Allows matches to begin quickly without long waits while keeping a fixed, fair real-time pace and a limited late-join window.
+
+## 2026-12-20 (late evening)
 
 ### Territory size options
 - Two choices when joining a match:
