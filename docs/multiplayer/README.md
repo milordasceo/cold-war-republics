@@ -6,18 +6,22 @@ The shared-world / multi-region meta-layer is **cancelled**. The game focuses on
 
 ## Match Structure
 
-A match consists of multiple republics on one shared map with buffer zones between neighbors.
+A match consists of up to **15 participants** (including bots) on one shared map with buffer zones between neighbors.
 
-Previous assumption of exactly 5 participants (3 humans + 2 bots) is open for revision. Target is a larger number of players (exact size to be determined).
+### Territory Size
 
-### Positioning
+Each republic’s map size can differ, but not significantly. The size is chosen when the player joins the game.
 
-All human players should have comparable starting positions and neighbor relations. No systematic positional advantage (e.g. permanent “center” slot).
+### Starting Resources
 
-Possible approaches:
-- Symmetric or near-symmetric arrangement.
-- Layouts where every republic has a similar number and type of borders.
-- Randomized or balanced starting resource distribution to offset any residual positional differences.
+- **Basic resources** are available to everyone.
+- **Rare resources** can appear in normal quantities or in small quantities (randomized per republic).
+
+### Borders / Geometry
+
+Every republic must have **between 3 and 5 borders** with neighboring republics.
+
+This ensures comparable diplomatic and border pressure for all participants. No systematic positional advantage (e.g. permanent “center” slot).
 
 ### Bots
 
@@ -33,13 +37,14 @@ Bots remain available to fill empty slots or provide additional neighbors. They 
 ## Design Intent
 
 - One self-contained match is the primary experience.
-- Larger player count increases diplomatic and border complexity without requiring a cross-match meta-layer.
-- Fair positioning and conscious bloc membership remain important.
+- Up to 15 participants with 3–5 borders each creates meaningful diplomacy and border complexity without a cross-match meta-layer.
+- Fair resource baselines and limited territory size variation keep starting conditions comparable.
 
 ## Open Questions
 
-- Target number of participants per match (humans + bots).
-- Concrete map layout that keeps positions fair at higher player counts.
+- Exact distribution of human vs bot slots within the 15 maximum.
+- How territory size is selected and constrained at join time.
+- Concrete map generation algorithm that guarantees 3–5 borders per republic.
 - How blocs function and interact when there are more than two possible alignments.
 - Replacement rules for inactive players.
 - Whether matches are persistent or have a defined duration/season.
