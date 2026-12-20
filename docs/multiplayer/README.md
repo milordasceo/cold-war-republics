@@ -1,51 +1,45 @@
 # Multiplayer Structure
 
-## Match Level (Core Session)
+## Core Decision (2026-12-20)
 
-A standard match consists of **5 participants**:
+The shared-world / multi-region meta-layer is **cancelled**. The game focuses on a single match that can support more than 5 participants.
 
-- 3 human players
-- 2 AI bots
+## Match Structure
+
+A match consists of multiple republics on one shared map with buffer zones between neighbors.
+
+Previous assumption of exactly 5 participants (3 humans + 2 bots) is open for revision. Target is a larger number of players (exact size to be determined).
 
 ### Positioning
 
-The previous “one player in the center” layout is under revision. All human players should have comparable starting positions and neighbor relations. No player should systematically have a positional advantage simply by being placed in the center.
+All human players should have comparable starting positions and neighbor relations. No systematic positional advantage (e.g. permanent “center” slot).
 
-Possible approaches (to be decided):
-- Symmetric or near-symmetric arrangement of the five republics.
-- Rotating or randomized advantageous positions across seasons.
+Possible approaches:
+- Symmetric or near-symmetric arrangement.
 - Layouts where every republic has a similar number and type of borders.
+- Randomized or balanced starting resource distribution to offset any residual positional differences.
 
-All five share one regional map with buffer zones between neighboring republics.
+### Bots
 
-## Global / Meta Layer
-
-Each match is a separate **region**, but regions are connected to a wider world.
-
-Connection is primarily through:
-- **Economy** — trade flows, commodity prices, or resource availability influenced across regions.
-- **Tension between republics** — events, bloc pressure, or diplomatic incidents in one region can affect others.
-- Additional mechanisms to be defined.
-
-The exact number of simultaneous matches (previously 5–7 for 25–35 players) remains open and should follow from the connection model rather than be fixed in advance.
+Bots remain available to fill empty slots or provide additional neighbors. They start moderately developed and form basic trade (see `docs/bots/`).
 
 ## Blocs
 
 - Joining a bloc must be a **conscious and non-trivial** decision.
-- Minimal requirements exist to filter out players who start and immediately abandon the game.
-- Inactive players are replaced after a period of inactivity.
-- A shared chat or portal for bloc members is desirable for coordination.
+- Minimal activity requirements exist to filter out players who start and immediately abandon.
+- Inactive players can be replaced after a period of inactivity.
+- A shared chat or portal for bloc members is desirable for coordination inside the match.
 
 ## Design Intent
 
-- Each region/match is playable and meaningful on its own.
-- The global layer creates longer-term context, economic interdependence, and Cold War atmosphere without making one match strictly dependent on another for basic survival.
-- Bloc membership has real costs and benefits and is not automatic.
+- One self-contained match is the primary experience.
+- Larger player count increases diplomatic and border complexity without requiring a cross-match meta-layer.
+- Fair positioning and conscious bloc membership remain important.
 
 ## Open Questions
 
-- Concrete layout that gives all human players comparable positions.
-- Exact mechanisms linking regions (shared market, events, technology, aid, etc.).
-- Requirements and process for joining a bloc.
+- Target number of participants per match (humans + bots).
+- Concrete map layout that keeps positions fair at higher player counts.
+- How blocs function and interact when there are more than two possible alignments.
 - Replacement rules for inactive players.
-- Whether a global map visualization or portal is needed.
+- Whether matches are persistent or have a defined duration/season.
