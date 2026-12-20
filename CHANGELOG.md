@@ -3,6 +3,16 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-20 (evening)
+
+### Multiplayer foundations — revised
+- Player positioning must be revised: the “one player in the center” layout creates unfair advantage. All human players should have comparable starting positions and neighbor relations.
+- Each match is a separate region connected to the wider world primarily through economy and tension between republics (and additional mechanisms to be defined).
+- The previous fixed structure of 25–35 players / 5–7 matches is open for revision and should follow from the connection model.
+- Joining a bloc must be a conscious and non-trivial decision with minimal requirements to filter out players who start and immediately quit. Inactive players are replaced after a period of inactivity.
+- A shared chat or portal for bloc members is desirable.
+- **Rationale**: Creates meaningful global context and fair local competition without forcing one match to depend on another for basic survival.
+
 ## 2026-12-20
 
 ### Bots — starting development and delayed geopolitics
