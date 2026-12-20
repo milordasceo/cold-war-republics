@@ -3,6 +3,15 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-20
+
+### Bots — starting development and delayed geopolitics
+- Bots start **moderately developed**, at minimum with extraction of at least one raw resource.
+- They form the basic international trade from the start of the match.
+- After **2 in-game years** they develop bloc preferences (West/East) and a defined aggression level toward neighbors.
+- Before year 2 they are primarily economic actors.
+- **Rationale**: Provides a stable early trade baseline while delaying geopolitical pressure until the player has time to establish their republic.
+
 ## 2026-12-19 (late evening)
 
 ### Citizens — fixed workplaces and loyalty
