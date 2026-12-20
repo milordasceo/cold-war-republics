@@ -5,6 +5,10 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### High-level genre mix
+- Overall description: a mix of *Workers & Resources: Soviet Republic* (deep planned economy and logistics), *Call of War* (real-time multiplayer match structure, joining, blocs, and persistent real-time progression), and classic RTS elements (direct border pressure, limited combat, and tactical decisions on the map).
+- **Rationale**: Provides a clear high-level positioning for the design.
+
 ### Match start & time rules
 - A match starts as soon as **at least 3 human players** have joined.
 - Time begins running immediately for those players.
