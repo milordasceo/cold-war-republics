@@ -9,11 +9,11 @@ Questions are asked one at a time. After each answer the file and related docs a
 - [x] Economy & Logistics under border pressure
 - [x] Citizens, jobs, and loyalty
 - [x] Bot personalities and decision-making
-- [ ] Global meta-layer coupling
+- [ ] Global meta-layer coupling (revised direction)
 - [ ] Victory conditions
 - [ ] Reconnaissance tools and costs
 - [ ] Late-game progression
-- [ ] World map and multiplayer foundations
+- [x] World map and multiplayer foundations (initial direction)
 
 ---
 
@@ -63,13 +63,11 @@ Before year 2 they are primarily economic actors.
 
 ## 4. Global meta-layer coupling
 
-**Proposal:**
+**Revised direction (2026-12-20):**
 
-Matches remain fully playable alone. The meta-layer (25–35 players) shares only a seasonal ranking and occasional world events (price shocks, bloc technology unlocks). No direct resource transfer between matches in the first version.
+Each match is a separate region connected to the wider world primarily through economy and tension between republics. The previous fixed 25–35 player / 5–7 match structure is open for revision. Blocs require conscious, non-trivial joining with minimal requirements; inactive players are replaced. Shared chat/portal for blocs is desirable.
 
-Question: Is this light coupling sufficient, or do we want a shared commodity market that affects prices across matches from day one?
-
-**Status:** Open
+**Status:** Direction set, details open
 
 ---
 
@@ -111,4 +109,11 @@ Question: What is the primary driver of late-game challenge — external events,
 
 ## 8. World map and multiplayer foundations
 
-**Status:** Under discussion
+**Direction (2026-12-20):**
+
+- Player positioning must be fair: no systematic center advantage.
+- Each match = separate region connected to the wider world via economy and inter-republic tension.
+- Bloc joining is conscious and non-trivial, with activity requirements and replacement of inactive players.
+- Shared bloc chat/portal is desirable.
+
+**Status:** Direction set, details open
