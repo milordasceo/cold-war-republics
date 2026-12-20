@@ -5,6 +5,12 @@ Newest entries at the top.
 
 ## 2026-12-20 (late evening)
 
+### Territory size options
+- Two choices when joining a match:
+  - **Medium**: 50% smaller than a standard *Workers & Resources: Soviet Republic* map.
+  - **Large**: 20% smaller than a standard *Workers & Resources: Soviet Republic* map.
+- **Rationale**: Gives players a clear choice while keeping territories smaller than classic WRSR, which helps manage larger multiplayer maps and focus on border/diplomacy interaction.
+
 ### Multiplayer — match parameters defined
 - Maximum of **15 participants** per match (including bots).
 - Each republic’s territory size can differ, but not significantly. Size is chosen when the player joins the game.
