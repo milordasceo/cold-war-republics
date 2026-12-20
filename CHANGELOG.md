@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-20 (late evening)
 
+### Multiplayer — match parameters defined
+- Maximum of **15 participants** per match (including bots).
+- Each republic’s territory size can differ, but not significantly. Size is chosen when the player joins the game.
+- **Basic resources** are available to everyone. **Rare resources** can appear in normal or small quantities.
+- Every republic must have **between 3 and 5 borders** with neighboring republics.
+- **Rationale**: Provides enough players for interesting diplomacy while keeping starting conditions and border pressure comparable for all participants.
+
 ### Multiplayer — global layer cancelled
 - The shared-world / multi-region meta-layer is **cancelled**.
 - Focus shifts to a single match that can support more than 5 participants.
