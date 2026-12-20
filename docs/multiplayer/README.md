@@ -30,6 +30,19 @@ This ensures comparable diplomatic and border pressure for all participants. No 
 
 Bots remain available to fill empty slots or provide additional neighbors. They start moderately developed and form basic trade (see `docs/bots/`).
 
+## Match Start (Proposed — Call of War style)
+
+Inspired by *Call of War*:
+
+- Matches are created with up to 15 slots.
+- Players join by selecting a free republic slot and choosing territory size (Medium / Large).
+- The match starts once a minimum number of human players has joined (exact threshold to be decided, e.g. 4–5).
+- Remaining empty slots are filled by bots.
+- Late joining is possible for a limited period after start (e.g. first 3–5 in-game days) if free slots remain.
+- Inactive players are replaced by bots after a period of inactivity.
+
+This model is under discussion.
+
 ## Blocs
 
 - Joining a bloc must be a **conscious and non-trivial** decision.
@@ -42,11 +55,13 @@ Bots remain available to fill empty slots or provide additional neighbors. They 
 - One self-contained match is the primary experience.
 - Up to 15 participants with 3–5 borders each creates meaningful diplomacy and border complexity without a cross-match meta-layer.
 - Two clearly defined territory sizes and fair resource baselines keep starting conditions comparable.
+- Match start should allow matches to begin without waiting for a full 15 players, while still permitting limited late joins.
 
 ## Open Questions
 
-- Exact distribution of human vs bot slots within the 15 maximum.
+- Minimum number of human players required to start a match.
+- Length of the late-join window after match start.
+- Exact rules and timing for replacing inactive players with bots.
 - Concrete map generation algorithm that guarantees 3–5 borders per republic while supporting the two size options.
 - How blocs function and interact when there are more than two possible alignments.
-- Replacement rules for inactive players.
 - Whether matches are persistent or have a defined duration/season.
