@@ -10,7 +10,10 @@ A match consists of up to **15 participants** (including bots) on one shared map
 
 ### Territory Size
 
-Each republic’s map size can differ, but not significantly. The size is chosen when the player joins the game.
+Two options are available when joining the game:
+
+- **Medium**: 50% smaller than a standard *Workers & Resources: Soviet Republic* map.
+- **Large**: 20% smaller than a standard *Workers & Resources: Soviet Republic* map.
 
 ### Starting Resources
 
@@ -38,13 +41,12 @@ Bots remain available to fill empty slots or provide additional neighbors. They 
 
 - One self-contained match is the primary experience.
 - Up to 15 participants with 3–5 borders each creates meaningful diplomacy and border complexity without a cross-match meta-layer.
-- Fair resource baselines and limited territory size variation keep starting conditions comparable.
+- Two clearly defined territory sizes and fair resource baselines keep starting conditions comparable.
 
 ## Open Questions
 
 - Exact distribution of human vs bot slots within the 15 maximum.
-- How territory size is selected and constrained at join time.
-- Concrete map generation algorithm that guarantees 3–5 borders per republic.
+- Concrete map generation algorithm that guarantees 3–5 borders per republic while supporting the two size options.
 - How blocs function and interact when there are more than two possible alignments.
 - Replacement rules for inactive players.
 - Whether matches are persistent or have a defined duration/season.
