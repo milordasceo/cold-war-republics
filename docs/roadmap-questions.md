@@ -8,11 +8,12 @@ Questions are asked one at a time. After each answer the file and related docs a
 
 - [x] Economy & Logistics under border pressure
 - [x] Citizens, jobs, and loyalty
-- [ ] Bot personalities and decision-making
+- [x] Bot personalities and decision-making
 - [ ] Global meta-layer coupling
 - [ ] Victory conditions
 - [ ] Reconnaissance tools and costs
 - [ ] Late-game progression
+- [ ] World map and multiplayer foundations
 
 ---
 
@@ -48,13 +49,15 @@ Hostage/coercion mechanics remain deferred.
 
 ## 3. Bot personalities and decision-making
 
-**Proposal:**
+**Decision (2026-12-20):**
 
-Bots already develop according to a priority model (needs → export → security). Add 3–4 personalities (Trader, Hardliner, Isolationist, Opportunist) that bias their aggression, trade willingness, and likelihood of building illegal routes or pushing the border.
+Bots start **moderately developed**, at minimum with extraction of at least one raw resource. They form the basic international trade from the start of the match.
 
-Question: Should personalities be visible to the player at match start, or discovered through observation?
+After **2 in-game years** they develop bloc preferences (West/East) and a defined aggression level toward neighbors.
 
-**Status:** Open
+Before year 2 they are primarily economic actors.
+
+**Status:** Decided
 
 ---
 
@@ -103,3 +106,9 @@ After ~1980 introduce Cold War events, new vehicle generations, and escalating b
 Question: What is the primary driver of late-game challenge — external events, internal decay, or neighbor aggression?
 
 **Status:** Open
+
+---
+
+## 8. World map and multiplayer foundations
+
+**Status:** Under discussion
