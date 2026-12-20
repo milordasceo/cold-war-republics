@@ -4,6 +4,8 @@
 
 A multiplayer planned-economy city-builder set in the Cold War era. Players control neighboring republics that share a contested buffer zone. The game emphasizes deep logistics, realistic infrastructure, limited visibility, diplomatic and low-intensity military pressure, and the tension of building next to both human opponents and AI bots.
 
+**Overall genre mix:** a combination of *Workers & Resources: Soviet Republic* (deep planned economy and logistics), *Call of War* (real-time multiplayer match structure, joining, blocs, and persistent real-time progression), and classic RTS elements (direct border pressure, limited combat, and tactical decisions on the map).
+
 The experience should feel like managing a real (if idealized) socialist republic under external pressure, not a pure sandbox or a full RTS.
 
 ## Design Pillars
