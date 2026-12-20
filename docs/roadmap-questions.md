@@ -13,7 +13,7 @@ Questions are asked one at a time. After each answer the file and related docs a
 - [ ] Victory conditions
 - [ ] Reconnaissance tools and costs
 - [ ] Late-game progression
-- [x] World map and multiplayer foundations (revised to single larger match)
+- [x] World map and multiplayer foundations (parameters defined)
 
 ---
 
@@ -109,11 +109,13 @@ Question: What is the primary driver of late-game challenge — external events,
 
 ## 8. World map and multiplayer foundations
 
-**Revised direction (2026-12-20):**
+**Parameters (2026-12-20):**
 
-- Single match with more than 5 participants (exact number open).
+- Single match with up to **15 participants** (including bots).
+- Territory size can differ slightly; chosen at join time.
+- Basic resources available to all; rare resources in normal or small quantities.
+- Every republic has **3 to 5 borders**.
 - Fair positioning: no systematic center advantage.
 - Blocs remain conscious and non-trivial to join; inactive players can be replaced.
-- Shared bloc chat/portal desirable inside the match.
 
-**Status:** Direction set, details open
+**Status:** Parameters defined
