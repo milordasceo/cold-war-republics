@@ -5,6 +5,16 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Sabotage and counter-intelligence
+- Sabotage and counter-intelligence form a separate, dedicated part of the aggressive side of the game.
+- Controlled through their own interface section (separate menu / control blocks), not mixed into the main economy UI.
+- Maximum realism within game constraints. No cartoonish or instant effects. Operations require preparation (agents, resources, time) and carry risk of failure, detection, or capture.
+- Examples of operations: infrastructure sabotage (power, logistics, factories), intelligence gathering, limited targeted actions against key personnel, subversion.
+- Countered by dedicated security structures (militia, counterintelligence, state security) that the player invests in. Detection chance scales with security investment versus operation quality.
+- Separate statistics for the military/intelligence side: active operations, success/failure rates, detected threats, costs, impacts. High-level indicators in general stats; detailed view in dedicated military dashboard.
+- Remains a supporting layer that grows in relevance with late-game escalation (from year 2–3). Does not turn the game into pure military strategy.
+- **Rationale**: Gives the aggressive side of the game its own clear, realistic, and controllable systems without overwhelming the core economic gameplay or introducing unrealistic mechanics.
+
 ### Laws system — general direction set, details deferred
 - Laws are a full-fledged, mandatory mechanic that must significantly influence the game.
 - Structure: laws for internal policy and external policy. Internal laws subdivided by domain (healthcare, military — e.g. mobilization, martial law, etc.). Many laws expected.
