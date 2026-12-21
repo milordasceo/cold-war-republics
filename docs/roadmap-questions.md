@@ -313,6 +313,27 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 ## Level 4 — Deep / Edge / Polish
 
 ### 4.1 UI / onboarding principles to fix WRSR complaints
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Onboarding must avoid the main pain points of *Workers & Resources: Soviet Republic*.
+
+Problems to fix:
+- WRSR has an extremely long and micro-heavy path (conveyors, power lines, water, sewage, precise placement) before reaching meaningful production.
+- The tutorial is minimal and does not explain critical dependencies (food for citizens, warehouse placement, conveyors, transformers, etc.). Players frequently have to demolish and restart.
+
+Our approach:
+- Staged, guided onboarding that starts with a small self-regulating settlement/village.
+- Construction workers are drawn from this initial settlement.
+- Progress happens in clear stages. The game guides the player and can suggest taking a break while things complete, then continuing.
+- Avoid deep micro-management of conveyors, water, and sewage as core early-game requirements.
+
+**Additional idea under consideration:**
+- A daily playtime soft limit (e.g. around 5 hours per real day) to keep opportunities more balanced across players.
+
+Exact tutorial stages and the status of the daily limit will be refined later.
+
 ### 4.2 Performance constraints (especially citizen simulation)
 ### 4.3 Modding / custom scenarios
 ### 4.4 Spectator / replay support
@@ -348,3 +369,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Bots after year 2: form opinions based on 2 years of interactions (or randomly if none). Strongly influenced by buffer events and trade. Global bloc conflicts also shift attitudes even without direct interaction.
 - Inactive players: republic continues in limited economic self-sufficiency mode. After 5 real days of absence it fully converts to a regular bot.
 - Helicopter/airlift: ~3× market price, small volume, requires actual aircraft ownership by one of the parties. Supporting emergency option.
+- Onboarding: staged, guided start from a small self-regulating settlement. Avoid WRSR-style micro-hell and minimal tutorial. Daily playtime soft limit under consideration.
