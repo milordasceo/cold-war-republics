@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Time system & session pacing — major revision
+- Previous rule (1 real day = 6 in-game months, continuous unpausable time) is no longer the primary model.
+- New direction: players should be able to play 2–3 hours per real day and achieve meaningful progress and make decisions during that session.
+- The game should not feel like pure WRSR, where buildings construct in the background and little happens while you are away.
+- Shift toward more decision-driven gameplay, possibly hybrid or reduced macro simulation, moving from pure macro control toward micro or “mini” control of key systems.
+- **Rationale**: Ensures that time spent playing produces visible results and agency rather than passive waiting.
+
 ### Victory conditions — direction set
 - Victory is mandatory and long-term.
 - Requires full self-sufficiency: everything needed is produced internally or reliably supplied by **bloc allies**.
