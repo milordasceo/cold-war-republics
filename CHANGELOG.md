@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Victory conditions — direction set
+- Victory is mandatory and long-term.
+- Requires full self-sufficiency: everything needed is produced internally or reliably supplied by **bloc allies**.
+- Plus full border control so that the buffer zone cannot be effectively attacked or captured.
+- Public information sheet shows high-level status (checkmarks for sufficient goods and exports) to all players. Full details only for self and allies.
+- **Rationale**: Creates a clear long-term goal that combines economic independence and border security without reducing the game to pure military conquest.
+
 ### Questions roadmap restructured
 - Created a multi-level questions file (`docs/roadmap-questions.md`).
 - Levels: 1 (surface/foundational), 2 (core systems), 3 (detailed mechanics), 4 (deep/edge).
