@@ -357,6 +357,12 @@ Exact implementation approach (aggregated groups, statistical models, limited in
 Modding support and custom scenarios are deferred to a later stage of development. Not a priority for the initial design phase.
 
 ### 4.4 Spectator / replay support
+**Status:** Deferred to later
+
+**Decision (2026-12-21):**
+
+Spectator mode and replay support are deferred to a later stage of development. Not a priority for the initial design phase.
+
 ### 4.5 Seasonal or event-driven rule variations
 
 ---
@@ -392,3 +398,4 @@ Modding support and custom scenarios are deferred to a later stage of developmen
 - Onboarding: staged, guided start from a small self-regulating settlement. Avoid WRSR-style micro-hell and minimal tutorial. Daily playtime soft limit under consideration.
 - Citizen simulation: not ultra-deep individual life stories. Lightweight enough for performance, but sufficient for statistics and mood/loyalty effects.
 - Modding / custom scenarios: deferred to later.
+- Spectator / replay support: deferred to later.
