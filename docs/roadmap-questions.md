@@ -64,12 +64,15 @@ Victory conditions must allow a fully solo path to victory (self-sufficiency wit
 
 Bots may still develop preferences over time, but this does not force human players into blocs.
 
-### 1.4 Reconnaissance — baseline availability
-**Status:** Open
+### 1.4 Reconnaissance & military development
+**Status:** Direction set
 
-**Context:** Visibility is full in the buffer, 200 m beyond it by default, 500 m after full border control. Further vision requires reconnaissance.
+**Decision (2026-12-21):**
 
-**Question:** Are the first reconnaissance tools (observation posts, basic agents) available from the early game, or are they gated behind mid-game technology / research?
+Military development (including reconnaissance) is neither trivial nor extremely hard (not on the level of nuclear power). It requires progressing through defined stages.
+
+- Baseline visibility beyond the buffer (200 m, or 500 m with full border control) shows **schematic information only**: locations, building types, and what is produced. Full graphical rendering of neighbor buildings is not shown (to avoid performance issues).
+- Advanced space reconnaissance (satellites) is only available when a bloc has the capability to launch rockets into space. Satellite development and deployment is a joint bloc project — it cannot be done solo. Successful satellites provide broader reconnaissance coverage.
 
 ### 1.5 Late-game pressure driver
 **Status:** Open
@@ -137,3 +140,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Escalation: blocking first, then capture. Illegal routes balanced by cost and detection only.
 - Victory direction: full self-sufficiency (internal or via stable trade) + full border control. Solo path is viable.
 - Blocs are optional. Non-alignment is fully supported.
+- Reconnaissance: schematic only at baseline; space recon requires joint bloc project.
