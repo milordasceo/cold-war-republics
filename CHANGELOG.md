@@ -5,6 +5,15 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Laws system — general direction set, details deferred
+- Laws are a full-fledged, mandatory mechanic that must significantly influence the game.
+- Structure: laws for internal policy and external policy. Internal laws subdivided by domain (healthcare, military — e.g. mobilization, martial law, etc.). Many laws expected.
+- The player must pass a law periodically (some law must be adopted or rejected within a set period).
+- Society reacts to each law based on current overall satisfaction/happiness.
+- Laws affect multiple systems (loyalty, economy, military readiness, migration, relations with neighbors, etc.).
+- Detailed design (specific laws, exact effects, costs, interactions) is deferred until most other systems are defined so laws can be properly tied to existing mechanics.
+- **Rationale**: Establishes laws as a core, impactful system early while avoiding premature detail before the rest of the game systems are solid.
+
 ### Territory size — fixed single size
 - Variable territory sizes cancelled.
 - All republics have the **same territory size**: approximately 50% smaller than a standard *Workers & Resources: Soviet Republic* map.
