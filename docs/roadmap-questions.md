@@ -264,6 +264,19 @@ Core rules:
 Opinion formation is grounded in realistic interaction history and wider geopolitical pressure. Exact weights and formulas will be refined later.
 
 ### 3.6 Inactive player replacement rules
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+When a player is inactive, their republic continues to develop on its own in a limited economic mode.
+
+Core rules:
+- While the player is absent, the republic develops autonomously with a focus on self-sufficiency (economic development only, minimal trade).
+- It behaves like a low-capability bot centered on internal supply rather than expansion or aggression.
+- If the player does not log in for **5 real days**, the republic fully converts into a regular bot and is controlled by the standard bot AI from that point.
+
+This keeps the map populated and functional without punishing temporary absences too harshly, while ensuring long-term inactive slots become proper bots. Exact self-sufficiency priorities and conversion details will be refined later.
+
 ### 3.7 Helicopter airlift exact costs and limits
 ### 3.8 Laws system
 **Status:** Direction set (detailed design deferred to end)
@@ -319,3 +332,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Hostages: small mechanic on buffer building capture. Workers taken hostage, negotiation follows (border adjustment, return building, resources/money, obligations). Buffer always has important shared resource worth capturing.
 - Propaganda: important internal tool for managing population mood (can justify military actions, influence activities like sports). External propaganda is weaker and blocked by laws against foreign broadcasting. Tourism is a full mechanic with attractiveness for neighbors and the map.
 - Bots after year 2: form opinions based on 2 years of interactions (or randomly if none). Strongly influenced by buffer events and trade. Global bloc conflicts also shift attitudes even without direct interaction.
+- Inactive players: republic continues in limited economic self-sufficiency mode. After 5 real days of absence it fully converts to a regular bot.
