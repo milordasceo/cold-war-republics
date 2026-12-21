@@ -14,11 +14,17 @@ For the first **1–3 in-game years** trade with neighbors through customs **exi
 - If the player did not arrange favorable trade flows or internal preparation early, they are late.
 - After the period ends, normal ability to negotiate and alter trade relations becomes available.
 
-### Helicopter Airlift
+### Helicopter / Airlift Supplies
 
-A **very expensive** emergency option exists for delivering resources by helicopter (bypasses customs and ground routes).
+Helicopter (or airplane) supplies are a costly emergency bypass option.
 
-- High cost makes it a last-resort tool, not a regular supply method.
+Core rules:
+- Cost is high — approximately **3×** the world market price. The expense must be strongly felt.
+- Volume is small compared to regular ground trade.
+- The aircraft must actually exist: either the player owns the helicopters/planes, or the trading partner does. There is no abstract button that magically summons a helicopter from nowhere.
+- Alternative bypass options can exist, such as using a neighbor’s railway if it is already connected and available.
+
+This remains a supporting emergency tool rather than a regular logistics method.
 
 ## Related Documents
 
@@ -29,4 +35,4 @@ A **very expensive** emergency option exists for delivering resources by helicop
 
 - Exact duration of the fixed-relations period (1, 2 or 3 years — configurable?).
 - What exactly is locked: prices, allowed goods, volume limits, or diplomatic stance?
-- Precise cost formula for helicopter airlifts.
+- Exact volume limits, frequency restrictions, and aircraft production requirements for airlifts.
