@@ -23,8 +23,14 @@ Upgrades focus on:
 
 These improve coverage, reaction speed, and detection chance against illegal routes and sabotage.
 
+## Interaction with Other Systems
+
+- Customs are the chokepoint for legal trade (especially important while early trade terms are fixed).
+- Capture of a customs point is a required step for military border movement.
+- Detection of illegal routes scales with investment in border security and patrols.
+
 ## Open Questions
 
 - Exact upgrade tree, costs, and numerical effects.
 - Whether customs throughput is a limited resource.
-- Detailed interaction rules with illegal routes.
+- Detailed interaction rules with illegal routes and sabotage.
