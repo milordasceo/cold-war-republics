@@ -20,19 +20,23 @@ Rules:
 These define the overall shape of the game. Almost everything else depends on them.
 
 ### 1.1 Victory conditions
-**Status:** In discussion
+**Status:** Direction set (details open)
 
-**Direction from user (2026-12-21):**
-Victory is mandatory. There must be something to aim for. However, it should be long-term and somewhat “ephemeral” — not a quick or purely military domination. Needs further discussion on what to tie it to (economy, borders, loyalty, etc.).
+**Decision direction (2026-12-21):**
 
-**Proposals under discussion:**
-- A. Economic dominance (sustained self-sufficiency + surplus + customs control).
-- B. Border control (all own customs + several foreign ones).
-- C. Ideological / bloc-based (long membership + tasks + high loyalty).
-- D. Combination: must hold two of three conditions (economy + customs + loyalty) for a long period.
-- E. Soft timed match: fixed duration, highest combined score wins.
+Victory is mandatory and long-term. It requires a combination of:
 
-**Question:** Which direction (or combination) feels right?
+1. **Full self-sufficiency** as the baseline. Everything needed must either be produced inside the republic or reliably supplied by **bloc allies** (not from neutral or hostile sources).
+2. **Full border control**. The republic fully controls its borders and the buffer zone so that an attack or capture of the buffer is effectively impossible. This implies prepared forces, reconnaissance, and infrastructure.
+
+These conditions together mean the republic has become a stable, self-sufficient entity that cannot be easily undermined from outside.
+
+**Visibility:**
+- All players see a public information sheet with high-level status: checkmarks for which goods are “sufficient” and what is being exported. Exact quantities are not shown to outsiders.
+- The player sees full detailed statistics for their own republic.
+- Allies see more detailed information about each other than non-allies do.
+
+Exact thresholds, duration required to hold the conditions, and precise definition of “full border control” remain open for later refinement.
 
 ### 1.2 Match duration
 **Status:** Open
