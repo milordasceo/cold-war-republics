@@ -108,7 +108,23 @@ To be asked only after Level 1 is closed.
 - Even internal technologies can be accelerated and made slightly cheaper by cooperating with an ally who already has the relevant prerequisite technology. However, free unlimited technology sharing is not allowed — cooperation gives a moderate benefit, not an overpowered shortcut.
 
 ### 2.2 Military units and capabilities
-What concrete military units exist beyond border forces and strongpoints? What can they actually do (block roads, capture buildings, raid, hold ground)?
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Military system stays realistic for a small republic. No tanks or heavy vehicles — the production cycle is too large.
+
+Core focus:
+- Infantry and their equipment: helmets, body armor, assault rifles.
+- These items can only be produced domestically or purchased from allies who produced them. Cannot be bought from bots or neutral sources.
+
+Additional capabilities:
+- Light support weapons: grenade launchers, mortars.
+- Vehicle modifications: if the republic produces or imports cars, they can be equipped with grenade launchers to create mobile fire groups.
+- Armored transport vehicles for moving infantry.
+- Production of mines and hand grenades.
+
+The military is a supporting layer for border control and local pressure, not a full army simulation.
 
 ### 2.3 Internal logistics depth
 How deep should the internal production chains, transport, and utility systems be compared to WRSR? What is explicitly simplified?
@@ -160,3 +176,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Reconnaissance: schematic only at baseline; space recon requires joint bloc project.
 - Late game: escalating Cold War pressure and increasing military presence starting from year 2–3. Game does not become pure military strategy.
 - Technology: requires specific buildings, costs money, sequential prerequisites, some tech only joint, moderate benefit from ally cooperation without free full sharing.
+- Military: infantry equipment focus (helmets, armor, rifles), light support (mortars, grenade launchers), vehicle modifications, mines/grenades. No tanks. Local or ally production only.
