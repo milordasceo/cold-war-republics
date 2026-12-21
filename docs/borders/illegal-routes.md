@@ -1,30 +1,27 @@
-# Illegal Routes
+# Illegal Routes and Smuggling
 
-Players can construct unofficial paths, trails, or tunnels that bypass customs.
+Illegal routes are player-initiated constructions that bypass official customs. Citizen illegal crossing for migration is a separate probability-based process and is not controlled by these routes.
 
-## Characteristics
+## Core Rules
 
-- These are **intentional player actions**.
-- Once discovered, the opponent understands they were deliberate.
-- They significantly affect gameplay (smuggling, infiltration, surprise pressure).
+- The player can build illegal routes. Primary option: **tunnels**. Other options: bribing customs officials or creating camouflaged openings in the border fence.
+- These routes allow limited illegal import of needed goods. Volume is significantly smaller than official trade.
+- Cost is high: **2–3×** market price, plus a chance the channel is discovered and burned.
+- Not a mega-mechanic — a supporting option that has real impact when used, but is moderately complex (preparation, risk, limited throughput).
+
+## Discovery and Consequences
+
+- Discovery risk increases if the neighbor invests in border security, patrols, or counterintelligence.
+- A burned route can temporarily damage relations and raise detection chances on other routes for a period.
+- Consequences upon discovery are player-defined (no automatic hard penalties). Possible responses include diplomatic pressure, counter-operations, confiscation, etc.
+- Can also be used for limited export of restricted goods or movement of agents (ties into sabotage/counter-intelligence without expanding the system).
 
 ## Balance
 
-Balance is achieved **only** through:
-- High construction cost and time.
-- Detection chance (influenced by the neighbor’s patrol level, road network, and counterintelligence).
-
-## Consequences
-
-Consequences upon discovery are **set by each player**. There are no automatic hard penalties. Possible responses include diplomatic pressure, counter-operations, confiscation, etc.
-
-## Counters
-
-- Patrols (require connecting roads between customs).
-- Counterintelligence and state security upgrades.
+Balance is achieved through high construction cost/time and detection chance. The system remains a risky, expensive alternative when official trade is restricted or unfavorable.
 
 ## Open Questions
 
-- Exact cost curves and detection formulas.
-- Differences between surface paths and tunnels.
-- Interaction with the 500 m visibility gained from military border control.
+- Exact construction costs, throughput numbers, and discovery formulas.
+- Differences in cost and risk between tunnels, bribes, and camouflaged openings.
+- Interaction with the 500 m visibility gained from full border control.
