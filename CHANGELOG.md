@@ -3,6 +3,17 @@
 This file records significant design decisions, changes, and rationale.
 Newest entries at the top.
 
+## 2026-12-22
+
+### Design review across all four question levels
+
+- Restored the distinction between unrestricted trading partners and eligible victory supply. Domestic production and reliable bloc-ally deliveries count. Solo production remains viable. The public sheet shows checkmarks while the owner and allies see the figures.
+- Reconciled the single match, uniform territory size and hybrid work model with the historical alternatives below. Opening trade continues under fixed terms. A disrupted route affects deliveries without rewriting the contract.
+- Linked the village tutorial, annual objectives, production, research, citizen needs, laws, tourism and bot decisions to their own feature files. The [former flat military page](docs/08-military-and-local-conflicts.md) now directs existing links to the current rules.
+- Documented how an occupied buffer building leads to negotiations. Kept migration separate from player-built routes and discovery separate from the affected player's choice of response.
+- Added **proposals for playtesting**, including a defensive border test, quarterly victory checks, a map example, offline handover, research contributions, service accounting and interaction cases. Their thresholds and formulas remain open. The law catalog, modding, scenarios, spectators and replays retain their earlier deferrals.
+- Reorganized the [question roadmap](docs/roadmap-questions.md) around decisions still needed and evidence for each. The [design index](README.md) links to current rules. Older entries below preserve the context of superseded decisions.
+
 ## 2026-12-21
 
 ### Further documentation expansion

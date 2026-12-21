@@ -1,74 +1,34 @@
-# Multiplayer Structure
+# Multiplayer and joining a match
 
-## Core Decision (updated 2026-12-21)
+## Decisions
 
-The shared-world / multi-region meta-layer is **cancelled**. The game focuses on a single match that can support more than 5 participants.
+One match contains up to 15 republics, including bots. Each participant runs one republic. There is no cross-match market, political pressure or required global account progression. A republic has 3–5 neighbors, a common territory size and access to basic resources. See [map generation](map.md).
 
-## Match Structure
+Start as soon as three humans join. Bots run remaining seats. Additional players can join available seats for five real days after the start. After five real days of absence a human republic passes to a regular bot. These are separate deadlines. See [time and government instructions](time.md).
 
-A match consists of up to **15 participants** (including bots) on one shared map with buffer zones between neighbors.
+Players can remain independent or join a [bloc](../diplomacy/README.md). All paths use the [same victory check](../vision/victory.md).
 
-### Territory Size
+## Proposal: seat ownership
 
-All republics have the **same territory size**: approximately **50% smaller** than a standard *Workers & Resources: Soviet Republic* map.
+| State | Who issues orders? | Can a newcomer claim it? | Next transition |
+|---|---|---|---|
+| Lobby reservation | Nobody spends or produces yet | Only after the owner releases it | Third confirmed human starts the match |
+| Unclaimed starting seat | Regular economic bot | Yes, before the entry deadline | Human claim or entry window closes |
+| Human present | Current player | No | Departure, disconnect or result |
+| Human away | Limited government with approved instructions | No | Return before timeout or permanent conversion |
+| Regular bot after conversion | Standard bot | No under this proposal | Match result |
+| Finished | Results are read-only | No | None |
 
-Variable sizes were cancelled — WRSR maps are too large for a multiplayer match with up to 15 republics.
+### Handover to a late arrival
 
-### Starting Resources
+1. List only seats without a prior human owner. Show public indicators, neighbor count, known opening terms and the remaining entry time. Hide private stocks and intelligence until the claim succeeds.
+2. Resolve simultaneous claims in match order. Recheck the seat and deadline at confirmation. Give the second claimant the refreshed list. A full match stays closed even if a player temporarily disconnects.
+3. Transfer the existing republic intact. Keep its production, people, budget, construction, treaty obligations, trade lock, known contacts and incident history. Remove the bot's uncommitted plans. Reveal the first decision and current risks.
+4. Use the shared game date for goals and restrictions. Provide [onboarding](../vision/onboarding.md) at the first unmet step. Never grant another starter village or reset an opening agreement.
 
-- **Basic resources** are available to everyone.
-- **Rare resources** can appear in normal quantities or in small quantities (randomized per republic).
+### Boundary cases
 
-### Borders / Geometry
-
-Every republic must have **between 3 and 5 borders** with neighboring republics.
-
-This ensures comparable diplomatic and border pressure for all participants. No systematic positional advantage (e.g. permanent “center” slot).
-
-### Bots
-
-Bots remain available to fill empty slots or provide additional neighbors. They start moderately developed and form basic trade (see `docs/bots/`).
-
-## Match Start & Time
-
-- A match starts as soon as **at least 3 human players** have joined.
-- Time begins running for those players immediately.
-- Additional players can join within the next **5 real days** after the match starts (if free slots remain).
-- Remaining empty slots are filled by bots.
-
-### Time System — Hybrid Active / Offline
-
-- **While the player is actively online** and managing the game (construction, logistics, operations): progress is faster. Speed depends on the player’s efficiency and the quality of their infrastructure.
-- **Before logging off**, the player can set instructions / tasks for their party / government. These continue to execute while the player is away.
-- **While offline**, the same tasks progress, but significantly slower (example given: ~5× slower than when the player is actively present).
-
-In a 2–3 hour active session the player should be able to accomplish something meaningful: a border military operation, construction of several buildings, setting up or adjusting logistics routes, diplomatic actions, etc.
-
-### Inactive Players
-
-- While the player is absent, the republic continues to develop autonomously in a limited economic mode focused on self-sufficiency (minimal trade). It behaves like a low-capability bot centered on internal supply.
-- If the player does not log in for **5 real days**, the republic fully converts into a regular bot and is controlled by the standard bot AI from that point.
-
-## Blocs
-
-- Blocs are **optional**. Players are not required to join a bloc. Non-alignment is a fully supported path.
-- Joining a bloc must be a **conscious and non-trivial** decision.
-- Minimal activity requirements exist to filter out players who start and immediately abandon.
-- Inactive players can be replaced after a period of inactivity.
-- A shared chat or portal for bloc members is desirable for coordination inside the match.
-
-## Design Intent
-
-- One self-contained match is the primary experience.
-- Up to 15 participants with 3–5 borders each creates meaningful diplomacy and border complexity without a cross-match meta-layer.
-- Uniform territory size and fair resource baselines keep starting conditions comparable.
-- Hybrid time system rewards active play while still allowing limited offline progress via tasks.
-- Matches start quickly (minimum 3 players) with a limited late-join window.
-
-## Open Questions
-
-- Exact speed ratio between active and offline modes, what kinds of tasks can be queued for offline execution.
-- What happens to queued offline tasks when a republic converts to a bot after 5 days of inactivity.
-- Concrete map generation algorithm that guarantees 3–5 borders per republic with uniform territory size.
-- How blocs function and interact when there are more than two possible alignments.
-- Whether matches have a defined maximum duration/season or continue indefinitely.
+- A lobby with two humans and thirteen bots waits. The third human starts every economy once. A later disconnect leaves the match running.
+- At exactly 120 hours after start, a new claim fails. A returning owner uses the independent absence deadline.
+- A player who joins at hour 119 and leaves at hour 120 keeps the seat until hour 240. A claim cannot turn a republic into a second human seat.
+- A match with no connected humans continues to honor existing commitments. Whether to end an entirely bot-controlled match early remains open.

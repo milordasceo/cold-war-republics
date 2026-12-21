@@ -1,47 +1,32 @@
-# Military, Sabotage & Local Pressure
+# Military readiness and local pressure
 
-## Overview
+## Decisions
 
-Military is a supporting layer for border control and local pressure, not a full army simulation. The system stays realistic for a small republic.
+The republic can equip infantry, patrol borders and conduct limited operations. Its economy cannot sustain a tank industry or a fleet of attack helicopters. Civilian aircraft remain available for [emergency freight](../economy/trade.md). Military pressure grows from game year 2 or 3. It raises the cost of neglecting logistics without making conquest the objective.
 
-## Infantry Equipment Focus
+Helmets, body armor and rifles must be made domestically or bought from an ally that produced them. Bots and neutral sellers cannot supply these items. Light support includes grenade launchers, mortars, mines and grenades. Locally made or imported civilian vehicles can become mobile support or armored infantry transports.
 
-No tanks or heavy vehicles — the production cycle is too large.
+## Proposal: readiness comes from the supply chain
 
-Core focus:
-- Infantry and their equipment: helmets, body armor, assault rifles.
-- These items can only be produced domestically or purchased from allies who produced them. Cannot be bought from bots or neutral sources.
+| Capability | Requirement | What the player can do | Main trade-off |
+|---|---|---|---|
+| Basic customs staff | Exists at start | Stop unauthorized construction | Static coverage only |
+| Mobile patrol | Crew, fleet, operating road and fuel | Respond to incidents and inspect routes | Draws people and transport from the economy |
+| Armed infantry | Trained staff and issued weapons | Hold a position or take a denied site | Missing protection reduces readiness. It does not turn armed personnel into civilians |
+| Sustained defense | Protective gear, supply, observation and reachable reserves | Defend the agreed sector and satisfy its security check | Replacement and maintenance compete with exports |
+| Light mobile support | Available vehicle, appropriate module, crew and upkeep | Support a local position or carry infantry | Converted vehicles leave the civilian fleet |
 
-Additional capabilities:
-- Light support weapons: grenade launchers, mortars.
-- Vehicle modifications: if the republic produces or imports cars, they can be equipped with grenade launchers to create mobile fire groups.
-- Armored transport vehicles for moving infantry.
-- Production of mines and hand grenades.
+### Procurement checks
 
-## Sabotage and Counter-intelligence
+Trace each restricted batch to the producing republic. Check the seller and current alliance before accepting the order and again before dispatch. An allied human reselling a third party's output cannot certify origin. A bot in the same bloc remains ineligible. A civilian truck can come from ordinary trade. Its military conversion requires domestic work and eligible equipment. A vehicle cannot haul goods while allocated to a unit.
 
-Sabotage and counter-intelligence form a separate, dedicated part of the aggressive side of the game. They are controlled through their own interface section (separate menu / control blocks).
+If membership changes before dispatch, suspend the sale and release unspent funds. After a valid dispatch keep the batch history, resolve the physical shipment and recheck future replacement supply. Already issued equipment remains in use. A lost seller cannot satisfy a continuing supply forecast.
 
-Core principles:
-- Maximum realism within game constraints. No cartoonish or instant effects.
-- Operations require preparation: agents, resources, time, and carry risk of failure, detection, or capture.
-- Types of operations (examples): infrastructure sabotage (power, logistics, factories), intelligence gathering, limited targeted actions against key personnel, subversion.
-- Countered by dedicated security structures (militia, counterintelligence, state security) that the player invests in. Detection chance scales with security investment versus operation quality.
-- Separate statistics for the military/intelligence side. High-level indicators appear in general statistics; detailed view is in the dedicated military dashboard.
-- Fits the existing escalation model (grows in relevance from year 2–3) and remains a supporting layer.
+### Player-facing checks
 
-## Late-Game Escalation
+Show personnel on duty, complete kits, partial kits, reachable transport, expected supply duration, unstaffed posts and return times. If the unit lacks transport, show *cannot reach the crossing in time*. If it has weapons but lacks helmets, distinguish that shortfall from *unarmed*. Never infer full readiness from the size of the stockpile alone.
 
-From the **2nd or 3rd in-game year**, counteraction between players and blocs becomes a significant factor and continues to escalate. Military presence on the map increases gradually, but the game does **not** become a pure military strategy. Economic and logistical management remain central.
-
-## Related Systems
-
-- Borders (buffer capture, hostages, illegal routes for agent movement).
-- Technology (some advanced military-related tech may require joint development).
-- Laws (mobilization, martial law, etc. — detailed later).
-
-## Open Questions
-
-- Exact operation list, costs, and success formulas for sabotage.
-- Production chain details for infantry equipment and modular factories.
-- How military readiness interacts with citizen loyalty and laws.
+- [Operations and counter-intelligence](operations.md) covers planning, preparation, detection and reporting.
+- [Capture and negotiations](../borders/conflict-escalation.md) governs civilian custody.
+- [Sector movement](../borders/border-movement.md) defines the two stages after taking a crossing.
+- [Research](../economy/research.md) and [laws](../citizens/laws.md) affect capabilities and staffing.

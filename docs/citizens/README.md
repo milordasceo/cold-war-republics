@@ -1,60 +1,25 @@
-# Citizens, Jobs & Loyalty
+# Citizens, needs and loyalty
 
-## Overview
+## Decisions
 
-Citizens are the workforce and the social base of the republic. The design aims to address common WRSR complaints (teleporting workers, lack of fixed jobs) while keeping systems performant and readable.
+Residents supply the workforce and react to living conditions. Track access to medicine, safety and crime, enough shops, food and clothing. Keep needs understandable without detailed pollution or individual life histories. Alcohol remains an optional idea. Fixed workplaces are desirable if their cost is acceptable.
 
-Citizen simulation is not ultra-deep individual life simulation. It is lightweight enough for performance but sufficient for aggregate statistics and mood/loyalty effects.
+Living standards drive loyalty. Direct foreign influence requires a tourism agreement or an active, permitted foreign campaign. A shared border alone has no social effect. Dissatisfied residents may leave. Laws can restrict legal crossings, but irregular migration remains possible.
 
-## Fixed Workplaces
+- [Work, needs and migration](population.md) explains who can work, what counts as service and how people move.
+- [Domestic and foreign laws](laws.md) connects public decisions to existing services.
+- [Tourism and broadcasting](../diplomacy/influence.md) defines when a neighbor can affect mood.
 
-Assigned (fixed) workplaces are a desired feature.
+## Proposal: district report
 
-- Implementation must not significantly hurt performance.
-- The system should be optional or carefully optimized so players who prefer flexibility are not forced into heavy micromanagement.
+Show resident count, active workforce, education, vacancies, service coverage, mood, loyalty trend and migration for the same reporting interval. Display the district with the worst shortage alongside the national average. A high average can conceal one settlement with no shop access.
 
-## Needs
+| Observation | First question to answer | Available response |
+|---|---|---|
+| Stores contain food but service is low | Can affected residents reach a staffed shop? | Reassign a shift or move a delivery to a closer shop |
+| Medical access fell after a new project | Did trained staff move to research or defense? | Restore appointments or reduce the competing assignment |
+| Security concerns rise | Are incidents rising or are patrols unavailable? | Compare incidents with reachable coverage before spending |
+| Mood changes after a campaign | Which audience was eligible and what service did it affect? | Inspect the campaign and unmet needs separately |
+| Emigration rises after a law | Did travel become harder while the original shortage persisted? | Address the cause and review the legal restriction |
 
-Citizen needs are basic and logical, not overdone with macro systems like pollution.
-
-Examples of important needs:
-- Access to medicine.
-- Safety / crime level.
-- Supply satisfaction: enough shops with sufficient food and clothing.
-- Optional light mechanics such as alcohol.
-
-Needs should be important enough that the player must pay attention to them, but not excessive.
-
-## Loyalty
-
-Loyalty is primarily driven by:
-- Living standards (housing, goods, services, wages).
-- Ideology / internal political factors.
-
-**Neighbor influence is conditional only:**
-- Felt when a tourist agreement exists with that neighbor, or
-- When the neighbor is actively conducting propaganda toward your citizens.
-
-There is no automatic loyalty pressure simply from sharing a border.
-
-## Migration
-
-- Mandatory mechanic.
-- Realistic: if citizens are highly dissatisfied, they can cross the border.
-- Cannot be fully prevented — illegal crossing is possible.
-- Legal crossing through main customs can be restricted via laws.
-
-## Related Systems
-
-- Propaganda (strong internal influence on mood; weaker external if no broadcasting ban).
-- Tourism (full mechanic that can influence relations and loyalty under certain conditions).
-- Laws (affect migration, loyalty, and many other systems; detailed design deferred).
-
-Hostage and coercion mechanics exist as a small supporting system tied to buffer captures.
-
-## Open Questions
-
-- Exact performance budget and technical approach for fixed workplaces and lightweight citizen simulation.
-- Whether fixed workplaces are fully optional or a recommended default with a flexible fallback.
-- Precise loyalty formulas and thresholds for productivity / emigration / dissent.
-- How tourist agreements and propaganda campaigns are established and countered.
+Keep causes visible. A neighboring blockade can indirectly reduce local food service even with no diplomatic contact. Attribute that loyalty effect to the food shortage. Count direct foreign persuasion only through the allowed channels.

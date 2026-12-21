@@ -1,41 +1,44 @@
-# Vision & Design Pillars
+# Vision and core loop
 
-## High-Level Vision
+## Decisions
 
-A multiplayer planned-economy game set in the Cold War era. Players control neighboring republics that share a contested buffer zone. The game emphasizes strategic decisions, logistics under pressure, limited visibility, diplomatic and low-intensity military interaction, and the tension of building next to both human opponents and AI bots.
+The player governs a small socialist republic. The design combines production planning and transport inspired by *Workers & Resources: Soviet Republic*, persistent match entry and voluntary blocs inspired by *Call of War*, and local tactical decisions from real-time strategy games. Each player runs a different republic. Cooperation means exchanging goods, making agreements and working on common projects while retaining control of your budget.
 
-**Overall genre mix (revised):** elements of *Workers & Resources: Soviet Republic* (planned economy and logistics), *Call of War* (real-time multiplayer match structure, joining, blocs), and classic RTS elements (direct border pressure and tactical decisions). The pure continuous macro simulation of WRSR is being reconsidered.
+The design succeeds when an economic choice has a visible consequence within **2–3 hours** of active play. A player can finish several buildings, reroute a supply chain, settle a dispute or complete a border operation. Players can give instructions to their government before leaving. They return to a changed situation and an achievable goal.
 
-The experience should feel like managing a socialist republic under external pressure through meaningful decisions rather than pure background construction.
+| Principle | Player decision | Evidence in play |
+|---|---|---|
+| Production has depth | Add a module or buy the missing input | The next batch shows the limiting resource and supplier |
+| Neighbors matter | Share a crossing or invest in a backup | A closure changes delivery forecasts on both sides |
+| Information has limits | Fund observation or rely on public indicators | A schematic identifies a factory without disclosing its stock |
+| Conflict stays local | Secure a crossing or protect a supply route | A dispute changes access, staffing and cost within a named sector |
+| Citizens matter | Reassign workers or restore a shop first | The district shows unmet demand and the effect on migration |
+| Non-alignment remains viable | Develop a domestic chain or accept a bloc commitment | Both routes can meet the same victory conditions |
 
-## Design Pillars
+The scope excludes free conquest of a neighbor's interior, large mechanized armies, a connected world of separate matches and a requirement to simulate each citizen's private life.
 
-1. **Decision-Driven Planned Economy**
-   - Production, transport, and citizen systems exist, but the core loop prioritizes choices that produce visible results within a play session.
-   - Self-sufficiency (internal or via bloc allies) is a long-term victory requirement.
+## Proposal: one cycle of play
 
-2. **Neighboring Republics as the Core Structure**
-   - The map is divided into republics.
-   - Interaction happens primarily through a shared buffer zone, customs, and limited reconnaissance beyond it.
+1. **Read the handover.** Compare the last plan with actual deliveries, current risks and time left on commitments. Group all consequences of one failure under its first cause.
+2. **Choose a result.** Pick a suggested goal or initiate a compatible action. Preview the stock, labor, permissions and time required. A player can work directly on the map or delegate a bounded order.
+3. **Commit resources.** Reserve only the people, money, transport and goods the plan needs. Show what competing work will wait. An unfunded plan remains a draft.
+4. **Observe the first change.** A completed warehouse has capacity. A working supply chain has a recorded delivery. Show those as separate milestones.
+5. **Respond.** Negotiate a route, protect it, change priorities or substitute local production. Show which consequence each response can reverse.
+6. **Hand over.** Preview unattended work, limits and stop conditions. Record the current objective and the next decision the government cannot make alone.
 
-3. **Limited Information & Reconnaissance**
-   - You do not see deep into a neighbor’s territory by default.
-   - Active investment in intelligence is required.
+### Example: the first steel shipment
 
-4. **Local, Logistics-Affecting Conflict**
-   - Conflict is expressed through border pressure, blocking, sabotage, and limited military actions rather than large-scale territorial conquest.
-   - Success or failure of military/diplomatic actions has clear economic consequences.
+The village provides builders. A nearby mine supplies ore. A bot sells coal under a fixed opening agreement. The player places a store and a steelworks, sees the road requirement before construction, and verifies the first delivered batch. A blocked approach then creates a choice between preserving coal, changing routes and negotiating access. The player schedules a second store before leaving. On return, the game reports the number of shifts protected and whether the new route actually carried freight.
 
-5. **Clarity & Feedback Over Opacity**
-   - Address common complaints of similar games: poor onboarding, hard-to-diagnose failures, frustrating vehicle AI, and late-game stagnation.
-   - Systems should be learnable even if deep.
+### Design checks
 
-6. **Cold War as Living Context**
-   - Blocs, reputation, technology access, and events create ongoing pressure and opportunities.
-   - Non-alignment is a viable but risky path.
+- Someone who knows nothing about conveyors can diagnose a stopped steelworks from the production panel.
+- A peaceful player can solve a late crisis with logistics or diplomacy. An armed player still needs supply and labor.
+- A player can describe the last decision, its cost, the observed result and the next attainable step without opening a wiki.
 
-## Non-Goals
+## Feature guides
 
-- Pure continuous macro city-builder where the main activity is waiting for background construction.
-- Full real-time strategy with large armies and free territorial conquest.
-- Pure single-player sandbox (multiplayer structure is foundational).
+- [Onboarding and recovery](onboarding.md) follows the settlement through its first breakdown.
+- [Events, goals and annual review](goals.md) connects daily choices to escalating pressure.
+- [Victory and the information sheet](victory.md) defines what the player is working toward.
+- [Match time](../multiplayer/time.md) separates active work from calendar deadlines.

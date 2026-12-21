@@ -1,53 +1,30 @@
-# Diplomacy, Propaganda, Tourism & Goals
+# Diplomacy and blocs
 
-## Overview
+## Decisions
 
-Diplomacy is flexible. Blocs are optional. Players can trade with any combination of neighbors and maintain normal relations with everyone. Non-alignment is a fully supported path.
+Blocs are optional. A republic may trade with both East and West, maintain good relations and win alone. Membership requires a deliberate choice and enough activity to discourage immediate abandonment. Bots can develop preferences after two complete game years. A shared coordination channel is desirable. The final number of blocs and the channel format remain open.
 
-## Blocs
+| What an agreement changes | Where to check it |
+|---|---|
+| Foreign influence, tourist capacity and revenue | [Tourism and broadcasting](influence.md) |
+| Eligible supply for a member and information rights | [Victory](../vision/victory.md) |
+| Shared technology and the launch requirement | [Research](../economy/research.md) |
+| Ordinary trade and protected opening terms | [Trade](../economy/trade.md) |
+| Territorial consent and negotiation intervals | [Border movement](../borders/border-movement.md) |
+| Personal goals and common commitments | [Annual review](../vision/goals.md) |
 
-- Joining a bloc must be a conscious and non-trivial decision.
-- Minimal activity requirements exist to filter out players who start and immediately abandon.
-- Bots may develop preferences over time, but this does not force human players into blocs.
-- Victory conditions support a fully solo path (self-sufficiency without relying on bloc allies).
+## Proposal: membership and agreements
 
-## Propaganda
+Start a playtest with two optional blocs. Distinguish a trading partner, a bilateral research partner and a fellow bloc member. A supply agreement alone grants neither detailed statistics nor a vote in a joint project. For restricted equipment, test a current bloc ally that actually manufactured the goods and is human-controlled.
 
-Propaganda is an important mechanic for managing the moods and sentiments of the population.
+1. Show eligibility after a working settlement, one fulfilled delivery and a completed development objective. Publish the conditions before a player applies. A bot must also pass its neutrality period.
+2. Show current obligations, accessible projects, detailed information rights and likely reactions before confirmation. Allow one pending application and one active membership. Expired or rejected applications grant no access.
+3. On acceptance, grant access to shared statistics and active coordination. Keep each budget, staff assignment and territory under its own government. A joint contribution needs explicit funding.
+4. Keep obligations during temporary absence. For permanent conversion, test a review of membership before granting new funds. Stop the former owner's access immediately. The bot inherits outstanding commitments.
+5. On exit, remove privileged access and recalculate future supply eligibility. Preserve delivered goods and paid domestic work. Recheck unshipped restricted orders, orbital access and joint projects. Ordinary legal trade can continue with the same seller under its existing terms.
 
-- **Internal propaganda**: Strong influence. Can turn the population against a neighbor so that military operations are justified and supported by the people. Can also promote or discourage specific activities (e.g. sports).
-- **External propaganda**: Exists but has weaker influence. Requires an existing connection with the neighbor. Only works if the neighbor does not have a law banning foreign broadcasting. Can modestly affect the mood of the neighbor’s population.
+### Pressure without forced participation
 
-## Tourism
+A bloc incident elsewhere can change a neighbor's opinion. The player sees the relevant public incident and a request, such as mediation or securing an approach. The player can decline, offer an alternative or contribute. A request cannot automatically launch an operation, surrender a crossing or enlist an independent republic.
 
-Tourism is a full mechanic of the game.
-- Players can develop tourism and increase tourist attractiveness.
-- Attractiveness applies to neighbors and more broadly across the map.
-- Tourism creates economic and social effects (visitor flows, revenue, influence on relations and loyalty under certain conditions).
-
-Neighbor influence on loyalty is conditional only: felt when a tourist agreement exists or when the neighbor conducts active propaganda.
-
-## Events, Goals, and Development Paths
-
-In-game events and goals form a core line of the game. The player should never log in without a clear, achievable purpose.
-
-- There must always be a goal so the player does not feel lost or bored.
-- Goals are always achievable.
-- Mini-goals exist across different domains: internal republic problems or opportunities, external relations, trade, military, production, etc.
-- The player initiates or chooses a direction (military, diplomatic, trade, economic, internal, production, etc.). The game proposes options to pursue.
-- The chosen development path is reviewed and adjusted yearly. New proposals appear for which direction to develop further.
-- There should be some overarching goal — either inter-bloc or individual for each player. This needs careful design.
-
-## Related Systems
-
-- Borders (diplomatic border movement every 3 months).
-- Economy (early fixed trade terms).
-- Citizens (loyalty and migration).
-- Laws (affect relations, broadcasting bans, etc. — detailed later).
-
-## Open Questions
-
-- Exact structure of yearly path reviews and goal generation.
-- Design of the overarching goal (individual vs inter-bloc).
-- Concrete costs and strength of propaganda and tourism effects.
-- How blocs function when there are more than two possible alignments.
+**Example.** A neutral importer buys food from the West and exports steel to the East. Joining the West can make future qualified food deliveries count toward victory. The steel agreement remains subject to its original terms. Departure removes the qualifying source for future reviews but leaves the food in local stores.

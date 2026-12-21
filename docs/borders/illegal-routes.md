@@ -1,27 +1,22 @@
-# Illegal Routes and Smuggling
+# Illegal imports and discovery
 
-Illegal routes are player-initiated constructions that bypass official customs. Citizen illegal crossing for migration is a separate probability-based process and is not controlled by these routes.
+## Decisions
 
-## Core Rules
+A player deliberately funds a channel. Tunnels are the primary example. Bribery or a concealed opening are alternatives. Capacity is much smaller than ordinary trade. Each import costs **2–3×** the reference market price and carries discovery risk. The affected player decides how to respond. Citizen migration is a separate [population process](../citizens/population.md).
 
-- The player can build illegal routes. Primary option: **tunnels**. Other options: bribing customs officials or creating camouflaged openings in the border fence.
-- These routes allow limited illegal import of needed goods. Volume is significantly smaller than official trade.
-- Cost is high: **2–3×** market price, plus a chance the channel is discovered and burned.
-- Not a mega-mechanic — a supporting option that has real impact when used, but is moderately complex (preparation, risk, limited throughput).
+## Proposal: one small channel per order
 
-## Discovery and Consequences
+1. Select a border, eligible supplier, good, volume and budget. Show setup time, price, expected delivery and an estimated risk band. No detailed knowledge of a neighbor's hidden patrol plan is required.
+2. Spend the setup cost and wait for preparation. Reserve a small load from a real stockpile. Recheck that the seller can supply that good. The channel can bypass a closed approach, never a ban on the origin of equipment.
+3. Resolve exposure for the shipment once. If undiscovered, unload at the destination. If discovered, show both sides a dated incident with the affected crossing and known evidence. Preserve the shipment's real location and prevent a second settlement.
+4. The affected side may ignore the incident, close access where it has authority, raise it in negotiations or assign an investigation. Charge only for actions actually taken. A bot may weigh the event in its own decision. Discovery imposes no automatic diplomatic penalty, confiscation or retaliation.
 
-- Discovery risk increases if the neighbor invests in border security, patrols, or counterintelligence.
-- A burned route can temporarily damage relations and raise detection chances on other routes for a period.
-- Consequences upon discovery are player-defined (no automatic hard penalties). Possible responses include diplomatic pressure, counter-operations, confiscation, etc.
-- Can also be used for limited export of restricted goods or movement of agents (ties into sabotage/counter-intelligence without expanding the system).
+### Balance example
 
-## Balance
+Test a channel that can carry one tenth of an ordinary load. If a patrol has a 10% chance to discover each independent shipment, the chance of at least one discovery in three trips is `1 − 0.9³ = 27.1%`. Reopening the menu cannot reroll a trip. Better staffed patrols can raise exposure. A 500 m observation range alone cannot reveal a concealed channel.
 
-Balance is achieved through high construction cost/time and detection chance. The system remains a risky, expensive alternative when official trade is restricted or unfavorable.
+Treat repeated trips as separate risks. A broken channel stops new dispatches. Release unshipped reservations. Resolve goods already in transit once under the actual response. A discovery on one channel does not automatically expose others.
 
-## Open Questions
+### Scope checks
 
-- Exact construction costs, throughput numbers, and discovery formulas.
-- Differences in cost and risk between tunnels, bribes, and camouflaged openings.
-- Interaction with the 500 m visibility gained from full border control.
+A resident can cross without a player-built channel. Building one never grants control over residents. A clandestine shipment cannot change a locked agreement, provide a sustainable victory credit or turn a bot into a valid infantry supplier. Agent transport and restricted exports remain optional ideas outside this import rule.

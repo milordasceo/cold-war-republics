@@ -1,38 +1,23 @@
-# Economy & Logistics
+# Economy and logistics
 
-## Overview
+## Decisions
 
-Planned-economy production chains and transport remain the core skill expression. Border pressure and fixed early trade terms force the player to plan carefully.
+The player chooses what to produce, which facilities to build and how to move scarce supplies. Complex goods require intermediate products and several production stages. The game handles local connections without requiring individual conveyor belts, pipes or sewer layouts.
 
-## Key Rules
+Customs trade operates from the start. Opening terms stay fixed for the first 1–3 game years. A blocked road can stop a delivery while the agreement remains valid. A real helicopter or plane can carry a small emergency shipment at about 3× the market price. A connected neighbor railway may provide another route.
 
-### Early-Game Fixed Trade Relations
+| Decision | Reference |
+|---|---|
+| Add a second plant, expand a module or redirect a truck | [Production and dispatch](production.md) |
+| Use a reserve, change a route or buy time | [Contracts and emergency transport](trade.md) |
+| Invest in specialists or work with an ally | [Research](research.md) |
+| Distinguish goods in stock from sustainable supply | [Victory accounting](../vision/victory.md) |
+| Diagnose a labor shortage | [Work and migration](../citizens/population.md) |
 
-For the first **1–3 in-game years** trade with neighbors through customs **exists and functions**, but **relations and exchange terms cannot be changed**.
+## Proposal: the supply view
 
-- What is available at the start remains fixed for this period.
-- If the player did not arrange favorable trade flows or internal preparation early, they are late.
-- After the period ends, normal ability to negotiate and alter trade relations becomes available.
+For each good show its origin, usable local stock, reserved stock, loads in transit, next confirmed arrival, required consumption and earliest projected shortage. Selecting a line traces the order back to a source and forward to a consumer. Forecasts show their assumptions.
 
-### Helicopter / Airlift Supplies
+If deliveries stop, calculate cover as usable stock divided by demand per period. With a continuous partial supply use the positive shortfall as the denominator. For irregular traffic, simulate scheduled arrivals in time order. A train arriving after a missed shift cannot erase that shift. If demand is zero, show *idle*. If supply meets demand, show *balanced at current rates*.
 
-Helicopter (or airplane) supplies are a costly emergency bypass option.
-
-Core rules:
-- Cost is high — approximately **3×** the world market price. The expense must be strongly felt.
-- Volume is small compared to regular ground trade.
-- The aircraft must actually exist: either the player owns the helicopters/planes, or the trading partner does. There is no abstract button that magically summons a helicopter from nowhere.
-- Alternative bypass options can exist, such as using a neighbor’s railway if it is already connected and available.
-
-This remains a supporting emergency tool rather than a regular logistics method.
-
-## Related Documents
-
-- Borders (buffer, customs, illegal routes) directly affect physical access even while trade terms are fixed.
-- See `docs/borders/` for blocking and control mechanics that impact logistics.
-
-## Open Questions
-
-- Exact duration of the fixed-relations period (1, 2 or 3 years — configurable?).
-- What exactly is locked: prices, allowed goods, volume limits, or diplomatic stance?
-- Exact volume limits, frequency restrictions, and aircraft production requirements for airlifts.
+A shortage report should answer four questions: what stopped first, who loses service next, what can still be changed, and when the change takes effect. Preserve these answers in the [return report](../multiplayer/time.md).

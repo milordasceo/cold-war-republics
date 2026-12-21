@@ -1,48 +1,25 @@
-# Bots & AI
+# Computer-controlled republics
 
-## Role
+## Decisions
 
-Bots occupy republic slots in a match. They are full economic and diplomatic actors, not simple placeholders.
+Bots occupy real seats. At match start each has at least one operating extraction site and offers basic international trade based on available resources. Local resources are randomized within the [map guarantees](../multiplayer/map.md). For the first two game years bots develop their economies and remain neutral toward all neighbors.
 
-## Starting Conditions
+After two years, trade and buffer incidents strongly affect each neighbor relationship. With little interaction, a random component can supply a starting attitude. Conflicts elsewhere on the same map can create bloc pressure. Bots can develop East or West preferences and different levels of aggression. They never force a human to join.
 
-- Bots start **moderately developed**.
-- At minimum, they have established extraction of at least one raw resource.
-- They form the **basic international trade** from the beginning of the match.
-- Receive a randomized set of resources that supports this starting level.
+A temporary [government](../multiplayer/time.md) has a narrower mandate than a regular bot. Five real days of absence trigger conversion. See [opinion and response](decisions.md) for a proposed model.
 
-## Development Instructions
+## Proposal: economic priorities
 
-Bots follow an initial development instruction focused on:
-1. Maintaining and expanding their starting resource extraction.
-2. Covering basic internal needs.
-3. Sustaining and growing trade flows.
+1. Calculate actual service gaps and stock cover including inbound shipments. Restore the first broken link in food, healthcare, power or minimum production before considering expansion.
+2. Maintain viable extraction and committed deliveries. Offer only available output after internal requirements and reservations. Honor opening terms, even when opinion changes.
+3. Choose between expanding a constrained stage and adding transport. Compare the extra delivered output of each choice. An idle mine behind a full store needs dispatch capacity.
+4. Maintain customs access and defensive coverage. Spend discretionary funds on eligible research, trade or diplomacy when essential services are covered.
+5. After neutrality, evaluate a limited response to observed events. A bot with no supplied unit must choose a feasible economic or diplomatic response.
 
-## Behavior After Year 2
+### Same rules for every controller
 
-For the first 2 years, bots simply develop themselves and treat all neighbors neutrally.
+Use the same stock accounting, transport limits, visibility, law effects, trade restrictions and deadlines as a human. A bot cannot see through fog, sell restricted infantry equipment, obtain a satellite alone or summon an aircraft. Record the public reason for a refusal without exposing private intelligence.
 
-After **2 in-game years**, opinion toward a specific neighbor is formed based on the interactions that occurred during those 2 years (if any).
+### Replacement cases
 
-- If there was little or no interaction, opinion forms with a random probability component.
-- Strong local factors that influence opinion: events in the buffer zone and the nature of trade relations.
-- Global factors also matter. Example: if the bot is in one bloc and the player is in the opposing bloc, and the player’s bloc mates begin military actions against the bot’s bloc mates elsewhere on the map, the bot’s attitude toward the player should shift accordingly (creating pressure to act against the player even if direct relations were previously neutral).
-
-Bots may still develop bloc preferences over time, but this does not force human players into blocs.
-
-## Inactive Player Conversion
-
-When a human player is inactive, their republic develops autonomously in a limited economic mode focused on self-sufficiency. After **5 real days** of absence it fully converts to a regular bot.
-
-## Design Goals
-
-- Bots should create meaningful pressure without requiring constant micro from the player.
-- Their economic decisions should be readable enough that a skilled player can anticipate or exploit them.
-- Early trade from bots provides a stable baseline; later interaction-based opinions add geopolitical tension.
-
-## Open Questions
-
-- Exact starting development level and which resources are guaranteed.
-- Exact weights and formulas for opinion formation after year 2.
-- What happens to queued offline tasks when a republic converts to a bot after 5 days.
-- Fog of war symmetry with players.
+A human arriving at an unclaimed starting seat inherits existing production and history. A permanent bot taking over a former human seat inherits the actual republic, including shortages. Do not grant the replacement the starting bot's free extraction capability. Its first task can be restoring a disrupted chain.

@@ -1,0 +1,43 @@
+# Bot opinion and response
+
+## Decisions
+
+During the first two complete game years the bot remains neutral and records interactions. Later it forms a separate opinion of each neighbor. Direct trade, border incidents and conflicts between allies elsewhere on the map matter. The same bot can cooperate with one neighbor and oppose another.
+
+## Proposal: explainable quarterly evaluation
+
+Store witnessed events by neighbor, date, cause, evidence and resolution. Distinguish an observed service failure from a deliberate act. Count a single incident once even if it affects multiple factories. A later settlement updates the same case. Hidden activity cannot affect the bot before discovery.
+
+### Trial scoring
+
+At month 24, compute the first evaluation from the recorded history. Revisit each quarter or after a material incident. Use the following starting values for testing. They express relative importance, not a final balance.
+
+| Evidence | Trial effect | Limit |
+|---|---|---|
+| Period with fulfilled trade | +4 | Up to +20 for repeated reliability |
+| Deliberate unfulfilled obligation | −8 | Down to −24. Exclude verified route failures |
+| Resolved dispute or honored settlement | +8 | Once per case |
+| Confirmed hostile block | −12 | Replace with capture severity if it escalates |
+| Confirmed capture | −25 | One active assessment per incident |
+| Conflict against a bloc partner elsewhere | −10 | Only with known opposing membership and an ongoing conflict |
+| No meaningful local history | Seeded value between −5 and +5 | Draw once per pair, retain across reloads |
+
+Sum the contributions and clamp to −100 through +100. Recompute from evidence, not by reapplying the whole history to last quarter's total. Test an eight-quarter rolling window for resolved events. Keep unresolved incidents active. Remove temporary bloc pressure when the conflict ends. Reassess bloc preference from observed support and harm across partners. A negative score for one neighbor does not imply membership of the opposite bloc.
+
+### From opinion to an action
+
+| Opinion | First response | Feasibility gate |
+|---|---|---|
+| +20 or above | Offer cooperation, a research contribution or new terms when allowed | Eligible partner, capacity and funds |
+| −19 to +19 | Retain current relations and prioritize supply | Existing obligations and available routes |
+| −20 to −39 | Seek assurances, reinforce patrols or refuse discretionary cooperation | Known reason, staffed route and budget |
+| −40 or below | Consider denying a disputed site after a warning | Authority, current evidence, affordable disruption and no cheaper adequate remedy |
+
+Round the final score to a whole number before using this table. Treat aggression as willingness to choose a costly response among feasible options. Capture still requires an actual block, reachable forces and supply. If the resulting shortage threatens the bot's own residents, prefer negotiation. Never select an action solely because a random draw was unfavorable.
+
+### Worked cases
+
+- Five fulfilled quarters give +20. An ongoing attack by the neighbor's ally against the bot's ally reduces this to +10. Cooperation cools while locked shipments continue. The score returns to +20 when that pressure ends, assuming no other change.
+- A local block becomes a capture. Replace −12 with −25. Do not add both. With no other evidence, the first response is protective. An honored release can add +8 once.
+- At month 23 an incident is recorded without ending neutrality. Existing defensive services continue. At month 24 the bot evaluates the record. A three-year trade lock still has twelve months left.
+- A republic converted after month 24 uses known history since match start. With no qualifying observations, initialize the same stable fallback as any other bot. Never read the former human's private unsubmitted plans.

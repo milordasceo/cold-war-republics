@@ -1,28 +1,24 @@
-# Borders & Buffer Zones
+# Borders and buffer zones
 
-## Overview
+## Decisions and feature rules
 
-The primary interaction space between republics is a **buffer (grey) zone**. This is where construction, trade infrastructure, visibility rules, and low-intensity conflict primarily occur.
+A border connects two republics. Both see the shared buffer and can build there. A change to a building, a crossing or an agreed line has different consequences. Resolve each through its own rule.
 
-## Key Documents
+| Question | Governing rule |
+|---|---|
+| Where can a project start and who can stop it? | [Buffer rights and shared deposits](buffer-zone.md). Width 800–1500 m |
+| What can move legally? | [Customs and patrols](customs.md). Each border has 2–4 fixed crossings |
+| What does the neighbor know? | [Visibility](visibility.md). Schematic observation reaches 200 m by default and 500 m under full local control |
+| Who controls the sector? | [Border movement](border-movement.md). Stepwise agreements or two stages of military control |
+| What happens to a blocked building and its workers? | [Escalation and negotiation](conflict-escalation.md). Blocking precedes capture |
+| How can supplies bypass customs? | [Illegal routes](illegal-routes.md). Small volumes, 2–3× price and discovery risk |
 
-- [buffer-zone.md](buffer-zone.md) — Size, construction rights, halves, shared resource.
-- [customs.md](customs.md) — Customs points and border forces.
-- [visibility.md](visibility.md) — Baseline schematic visibility and reconnaissance (including space recon).
-- [border-movement.md](border-movement.md) — Pushing the effective border via diplomacy or force + hostages.
-- [conflict-escalation.md](conflict-escalation.md) — Blocking → capture model.
-- [illegal-routes.md](illegal-routes.md) — Player-built tunnels, bribes, camouflaged openings, and smuggling.
+## Proposal: shared border record
 
-## Current Core Rules (summary)
+Keep one agreed line and one set of crossings per pair of neighbors. A sector belongs to a crossing. Record legal territory, practical control, building owner, operating access, observed information and the last accepted proposal separately. A map overlay lets players select any one of those layers. Both players see the same accepted line and the same public interruption time.
 
-- Buffer width: configurable 800–1500 m. Always contains at least one important shared resource.
-- Both sides can build in the buffer. Neighbor can stop construction on their half (basic function available from start, upgradable).
-- 2–4 fixed customs points in the middle. Effective patrols require a physical road connecting them.
-- Full visibility inside buffer. Beyond buffer: 200 m baseline schematic visibility (locations, building types, production). Full border control extends this to 500 m. Space recon is a joint bloc project only.
-- **Border movement**:
-  - Diplomacy: once every 3 in-game months, stepwise proposal for neighbor approval.
-  - Military: capture + repair customs point + build strongpoint on neighbor side → 50% control around that point; further infrastructure for remaining 50%. Full control grants 500 m schematic visibility from the new border.
-- Escalation starts with blocking, then capture. Capture of a buffer building automatically creates hostages and a negotiation phase.
-- Illegal routes are player-built (mainly tunnels). Limited volume at 2–3× market price + discovery risk. Supporting option only.
+### Example: a mine changes hands
 
-See individual files for full details and open questions.
+A owns a mine across the line in B's half. B blocks its access. A still owns the mine. If B captures it, B controls the site and the workers present enter negotiations. Neither event redraws the line, grants 500 m observation or transfers stock already delivered elsewhere. A settlement can return the mine and release the workers together. Any boundary clause must pass the usual diplomatic checks.
+
+Compare [defensive security for victory](../vision/victory.md) with [military control of a sector](border-movement.md) before assigning a control bonus.

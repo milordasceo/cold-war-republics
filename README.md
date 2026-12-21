@@ -1,55 +1,38 @@
 # Cold War Republics
 
-**Documentation repository** for a multiplayer city-builder / planned-economy simulation.
+A multiplayer planned-economy game in the Cold War. Design documentation only. The repository contains no playable build.
 
-Inspired by *Workers & Resources: Soviet Republic*, but built from the ground up around neighboring republics, a shared buffer zone, Cold War tension, and local conflicts.
+## What the player does
 
-## Status
+A border closure stops coal deliveries. The steelworks still has two shifts of stock. You can send a train through a neighbor, pay for a small airlift, or cut production to keep the settlement supplied. Each option changes what you can finish before you sign off. When you return, the game shows which instruction worked, which failed, and what you can do next.
 
-Early design / documentation phase. No code yet.
+Up to 15 republics share one match. Each has 3–5 neighbors. Players develop industry, negotiate access to shared resources and defend their side of the border. The Cold War increases pressure from year 2 or 3. Local conflict matters because it can interrupt that economy.
 
-## Core Pitch
+Victory requires **both self-sufficiency and control of every border**. Domestic production and reliable deliveries from bloc allies can qualify. Trade with other partners remains useful. A non-aligned republic can win with its own production and conventional reconnaissance.
 
-You run a planned-economy republic during the Cold War. Your republic sits next to others (human players and AI bots) on a single shared map (up to 15 participants). Between you is a configurable buffer zone where both sides can build, trade, and contest control. Beyond the buffer, visibility is limited and schematic by default. Diplomacy, trade, sabotage, limited military pressure, and continuous achievable goals all matter.
+## How to read the rules
 
-Victory is long-term and requires full self-sufficiency (internal or via stable trade) plus full border control. Blocs are optional; solo victory is fully supported.
+- **Decision** records the agreed direction. A later explicit correction supersedes an earlier suggestion.
+- **Proposal** describes a complete way to playtest that direction. All subsections, formulas, cases and values under a proposal share that status until the next heading of equal or higher rank.
+- **Example** gives a reproducible situation. Its numbers are illustrative. **Open** means a choice still needs a decision or playtest.
 
-## Documentation Structure
+Start with the [first session](docs/vision/onboarding.md), follow a [year of decisions](docs/vision/goals.md), then check [how a match ends](docs/vision/victory.md).
 
-Documentation is organized into thematic folders. Each folder contains a main `README.md` (overview + links) and separate files for specific features or mechanics.
+## Design reference
 
-| Folder | Topic |
-|--------|-------|
-| [docs/vision/](docs/vision/) | High-level vision, design pillars |
-| [docs/borders/](docs/borders/) | Buffer zone, customs, visibility, border movement, illegal routes, hostages |
-| [docs/economy/](docs/economy/) | Planned economy, production chains, transport, early fixed trade, airlifts |
-| [docs/citizens/](docs/citizens/) | Population, needs, loyalty, migration |
-| [docs/military/](docs/military/) | Infantry equipment, sabotage, counter-intelligence, local pressure |
-| [docs/diplomacy/](docs/diplomacy/) | Optional blocs, propaganda, tourism, events & goals |
-| [docs/multiplayer/](docs/multiplayer/) | Single match structure (up to 15), hybrid time, inactive players |
-| [docs/bots/](docs/bots/) | Bot starting conditions and post-year-2 opinion formation |
-| [docs/roadmap-questions.md](docs/roadmap-questions.md) | Multi-level open questions |
-| [docs/glossary.md](docs/glossary.md) | Terms |
+| Question | Where the rule lives |
+|---|---|
+| What should a session feel like? | [Vision and core loop](docs/vision/README.md) |
+| Who joins, and what keeps running at night? | [Multiplayer](docs/multiplayer/README.md), [map](docs/multiplayer/map.md), [clocks and handover](docs/multiplayer/time.md) |
+| Who can build, cross, see or capture? | [Borders and customs](docs/borders/README.md) |
+| How do goods reach a shop or a factory? | [Economy](docs/economy/README.md), [production](docs/economy/production.md), [trade](docs/economy/trade.md) |
+| What can allies research together? | [Technology](docs/economy/research.md) |
+| Who works, moves or supports a law? | [Citizens](docs/citizens/README.md), [work and migration](docs/citizens/population.md), [laws](docs/citizens/laws.md) |
+| What can a small republic field? | [Military](docs/military/README.md), [operations and counter-intelligence](docs/military/operations.md) |
+| What changes across the border? | [Diplomacy and blocs](docs/diplomacy/README.md), [tourism and broadcasting](docs/diplomacy/influence.md) |
+| How do computer-controlled neighbors decide? | [Bots](docs/bots/README.md), [opinion and response](docs/bots/decisions.md) |
+| What still needs a decision? | [Four-level roadmap](docs/roadmap-questions.md), [glossary](docs/glossary.md), [decision history](CHANGELOG.md) |
 
-**Decision log**: [CHANGELOG.md](CHANGELOG.md)
+## Updating the design
 
-## Principles
-
-- Document decisions, not just features.
-- Prefer clarity and realism over pure fantasy.
-- Address known pain points of similar games (onboarding, feedback, logistics micro, late-game stagnation).
-- Keep military and conflict *local* and logistics-affecting rather than full RTS.
-- Always provide achievable goals so the player has clear direction.
-
-## Workflow
-
-After each design discussion:
-1. Update relevant feature files and the folder’s main README with full details.
-2. Update higher-level docs (vision, etc.) if the change affects them.
-3. Add an entry to `CHANGELOG.md`.
-4. Update the roadmap questions file.
-5. Update this README only if the overall structure or pitch changes.
-
----
-
-*This is a living design document. Changes are tracked in CHANGELOG.md and git history.*
+Discuss one question at a time, in level order. After an answer, update the feature file, its folder index and every rule that consumes the result. Update the roadmap status and record the change and reason at the top of the decision history. Change this index when the pitch or navigation changes. Keep private conversations and account information out of this public repository.
