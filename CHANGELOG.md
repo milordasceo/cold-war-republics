@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Internal logistics depth
+- Production chains must be meaningful but not micro-heavy. Avoid deep conveyor, precise routing, water, and sewage micromanagement.
+- You cannot build a single building that instantly produces complex finished goods (e.g. assault rifles).
+- Chains exist: iron ore mining → smelting into steel (requires ore + coal) → intermediate products → finished goods.
+- Complex items require either multiple factories or a modular factory with several blocks (e.g. 3–4 modules producing different components).
+- **Rationale**: Provides enough depth for planning and investment to feel rewarding without the tedium of low-level logistics simulation.
+
 ### Military system — infantry equipment focus
 - Military stays realistic for a small republic. No tanks or heavy vehicles — production cycle is too large.
 - Core: infantry equipment (helmets, body armor, assault rifles). These can only be produced domestically or purchased from allies who produced them. Cannot be bought from bots or neutral sources.
