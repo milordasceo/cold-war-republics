@@ -38,12 +38,20 @@ These conditions together mean the republic has become a stable, self-sufficient
 
 Exact thresholds, duration required to hold the conditions, and precise definition of “full border control” remain open for later refinement.
 
-### 1.2 Match duration
-**Status:** Open
+### 1.2 Time system & session pacing
+**Status:** Major revision in progress
 
-**Context:** Time cannot be paused or accelerated. 1 real day = 6 in-game months.
+**Previous rule (cancelled as primary):** 1 real day = 6 in-game months, continuous unpausable time.
 
-**Question:** Does a match have a maximum duration (e.g. 2–4 real months / fixed number of in-game years), or does it continue indefinitely until players leave or a victory condition is met?
+**New direction (2026-12-21):**
+Players should be able to play 2–3 hours per real day and achieve meaningful progress and make decisions during that session. The game must not feel like pure WRSR, where buildings construct in the background and little happens while you are away.
+
+Possible approaches under discussion:
+- Shift away from heavy continuous macro simulation toward more decision-driven gameplay.
+- Hybrid: some systems run in the background, but the core loop is about making choices that have visible effects within a session.
+- Move from pure macro control toward micro or “mini” control of key systems.
+
+**Open:** Exact time ratio, whether construction and logistics are still fully simulated, and how much agency the player has in a single 2–3 hour session.
 
 ### 1.3 Blocs — basic existence and number
 **Status:** Open
@@ -116,10 +124,11 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - No global meta-layer. Single match only.
 - Up to 15 participants, 3–5 borders each.
 - Territory sizes: Medium (−50% WRSR), Large (−20% WRSR).
-- Match starts at ≥3 humans. Time is real-time, unpausable, 1 real day = 6 in-game months. Late join window: 5 real days.
+- Match starts at ≥3 humans. Late join window: 5 real days.
 - Early trade terms fixed for 1–3 years. Expensive helicopter emergency supply.
 - Fixed workplaces desired if performance allows.
 - Loyalty mainly from living standards; neighbor influence only via tourism or propaganda.
 - Bots start moderately developed, form basic trade immediately, gain bloc preferences and aggression after 2 years.
 - Buffer 800–1500 m, customs 2–4, border movement via diplomacy (every 3 months, stepwise) or military capture of customs + strongpoint.
 - Escalation: blocking first, then capture. Illegal routes balanced by cost and detection only.
+- Victory direction: full self-sufficiency (internal or bloc-supplied) + full border control.
