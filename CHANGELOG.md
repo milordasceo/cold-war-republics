@@ -5,6 +5,15 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Illegal routes and smuggling
+- Illegal routes are player-initiated constructions, not something citizens build themselves for migration (citizen illegal crossing is a separate probability-based process).
+- Player can build illegal routes, primarily tunnels. Other options: bribing customs officials or creating camouflaged openings in the border fence.
+- These routes allow limited illegal import of needed goods. Volume is significantly smaller than official trade.
+- Cost is high: 2–3× market price, plus a chance the channel is discovered and burned.
+- Not a mega-mechanic — an existing supporting option that has real impact when used, but is moderately complex (preparation, risk, limited throughput).
+- Additional grounded suggestions: discovery risk increases with neighbor border security investment; a burned route can temporarily damage relations and raise detection chances on other routes; can also support limited agent movement (ties into sabotage without expanding the system).
+- **Rationale**: Provides a risky, expensive alternative for obtaining goods when official trade is restricted or unfavorable, without creating a dominant or overly complex mechanic.
+
 ### Sabotage and counter-intelligence
 - Sabotage and counter-intelligence form a separate, dedicated part of the aggressive side of the game.
 - Controlled through their own interface section (separate menu / control blocks), not mixed into the main economy UI.
