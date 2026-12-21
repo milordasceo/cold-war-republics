@@ -179,6 +179,22 @@ Needs should be important enough that the player must pay attention to them, but
 ## Level 3 — Detailed Mechanics
 
 ### 3.1 Sabotage and counter-intelligence
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Sabotage and counter-intelligence form a separate, dedicated part of the aggressive side of the game. They are controlled through their own interface section (separate menu / control blocks), not mixed into the main economy UI.
+
+Core principles:
+- Maximum realism within game constraints. No cartoonish or instant effects.
+- Operations require preparation: agents, resources, time, and carry risk of failure, detection, or capture.
+- Types of operations (examples): infrastructure sabotage (power, logistics, factories), intelligence gathering, limited targeted actions against key personnel, subversion.
+- Countered by dedicated security structures (militia, counterintelligence, state security) that the player invests in through buildings, personnel, and funding. Detection chance scales with security investment versus operation quality.
+- Separate statistics for the military/intelligence side: active operations, success/failure rates, detected threats, resource costs, impacts on production and loyalty. High-level indicators appear in general statistics; detailed view is in the dedicated military dashboard.
+- Fits the existing escalation model (grows in relevance from year 2–3) and remains a supporting layer rather than turning the game into pure military strategy.
+
+Exact operation list, costs, success formulas, and UI layout will be refined later.
+
 ### 3.2 Illegal routes and smuggling consequences
 ### 3.3 Hostage / coercion mechanics (deferred)
 ### 3.4 Propaganda and tourism effects in detail
@@ -234,3 +250,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Logistics: meaningful production chains and modular factories, but no heavy micro-management of conveyors, water, or sewage.
 - Citizen needs: basic and logical (medicine, safety, supply of food/clothes, etc.). Migration is mandatory and cannot be fully stopped (illegal crossing possible; legal crossing restricted by laws).
 - Laws: mandatory full mechanic (internal + external policy). Society reacts based on satisfaction. Detailed design deferred to the end.
+- Sabotage & counter-intelligence: separate realistic system with dedicated UI and statistics. Operations require preparation and carry risk. Countered by security investment. Supporting layer, not pure military game.
