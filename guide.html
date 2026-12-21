@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#133c46">
+  <title>Cold War Republics · Справочник</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reading">К содержанию страницы</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#intro" aria-label="Cold War Republics, начало">
+        <svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><path d="M1 2h32v21L17 34 1 23Z" fill="#efbe61"/><path d="M4 22V11l7 4V9l7 5V9h4v8h3V6h4v16l-12 8Z" fill="#133c46"/><path stroke="#efbe61" stroke-width="2" stroke-dasharray="3 2" d="M8 20h18"/></svg>
+        <span>Cold War<br>Republics</span>
+      </a>
+      <nav aria-label="Справочник">
+        <a href="#contents">Разделы</a>
+        <a href="#review">Вопросы</a>
+        <a href="#search" aria-label="Поиск"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg></a>
+      </nav>
+    </div>
+    <div id="progress"></div>
+  </header>
+  <div class="layout">
+    <aside aria-label="Оглавление"><div class="side"><a href="#roadmap-questions">Дорожная карта</a><div id="toc"></div></div></aside>
+    <main id="reading" tabindex="-1">
+      <noscript>Все главы доступны подряд. Для поиска и оглавления включите JavaScript.</noscript>
+      <section hidden id="catalog"><h1 tabindex="-1">Разделы</h1></section>
+      <section hidden id="lookup">
+        <h1 tabindex="-1">Поиск по справочнику</h1>
+        <label for="query">Слово или часть фразы</label>
+        <input type="search" id="query" placeholder="Например, уголь или таможня" maxlength="100" autocomplete="off">
+        <p id="count" role="status"></p><div id="matches"></div>
+      </section>
+      <section hidden id="questions">
+        <h1 tabindex="-1">Открытые вопросы</h1>
+        <p>Сначала <a href="#roadmap-questions">решение 1.1 о победе</a>. В каждом пункте есть переход к полному описанию механики.</p>
+        <label for="kind">Что нужно сделать</label><select id="kind"></select>
+        <label for="domain">Раздел игры</label><select id="domain"></select>
+        <p id="total" role="status"></p><div id="queue"></div>
+      </section>
+      <div id="book">
+<!-- chapters -->
+      </div>
+      <nav id="turn" aria-label="Перелистывание"></nav>
+    </main>
+  </div>
+  <template id="cover">
+    <figure class="cover">
+      <svg viewBox="0 0 480 232" role="img" aria-label="Схема двух республик. Поставки угля с шахты через два перехода в буфере на комбинат.">
+        <defs>
+          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#133c46" opacity=".13" fill="none"/></pattern>
+          <pattern id="zone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#b68334" opacity=".45" stroke-width="2" d="M0 0V8"/></pattern>
+          <g id="post"><rect x="-10" y="-10" width="20" height="20" rx="2" fill="#fff9e8" stroke="#143d46" stroke-width="3"/><path d="M-6 0H6M0-6V6" stroke="#143d46" stroke-width="3"/></g>
+          <g id="tree"><path d="M0-10L-6 0h4l-6 7H8L2 0h4Z" fill="#639482"/></g>
+        </defs>
+        <path fill="#bedacf" d="M0 0H480V232H0Z"/>
+        <path fill="#b9d5df" d="M244 0H480V232H215L260 171 226 90Z"/>
+        <path fill="#f8e8bf" d="M205 0H281L264 88 298 174 257 232H171L219 164 186 94Z"/>
+        <path fill="url(#zone)" d="M205 0H281L264 88 298 174 257 232H171L219 164 186 94Z"/>
+        <path fill="url(#grid)" d="M0 0H480V232H0Z"/>
+        <path d="M244 0L226 90 260 171 215 232" fill="none" stroke="#936027" stroke-width="2" stroke-dasharray="5 4"/>
+        <g stroke="#729b95" stroke-width="1" fill="none" opacity=".7"><path d="M0 144Q56 129 92 193T182 232M0 157Q51 142 81 201T141 232M0 169Q41 152 70 210T110 232M309 0Q313 50 394 47T480 102M324 0Q329 39 395 36T480 88M343 0Q346 29 399 25T480 76"/></g>
+        <path d="M-2 60L58 54 115 114H158L190 78H311L349 117H403L482 174M158 114L197 170H322L349 117" stroke="#fcfaed" stroke-width="10" fill="none" stroke-linejoin="round"/>
+        <path d="M-2 60L58 54 115 114H158L190 78H311L349 117H403L482 174M158 114L197 170H322L349 117" stroke="#416169" stroke-width="2" fill="none"/>
+        <use href="#post" x="228" y="78"/><use href="#post" x="260" y="170"/>
+        <g fill="#143d46"><path d="M41 106L57 62 74 106H68L57 77 47 106ZM46 94H69V99H46Z"/><circle cx="57" cy="64" r="9"/><path d="M55 62L87 86 85 90 55 66ZM35 103H91V112H35Z"/><path d="M380 114V89l17 8V86l17 8V70h8v29h6V60h8v54Z"/></g>
+        <path d="M385 105H425" stroke="#f1c265" stroke-width="5" stroke-dasharray="6 4"/>
+        <g fill="#143d46" font-family="system-ui,sans-serif" font-weight="700" font-size="19"><text x="22" y="134">Шахта</text><text x="240" y="35" text-anchor="middle">Буфер</text><text x="340" y="158">Комбинат</text></g>
+        <use href="#tree" x="136" y="41"/><use href="#tree" x="152" y="48"/><use href="#tree" x="146" y="28"/><use href="#tree" x="367" y="188"/><use href="#tree" x="383" y="195"/><use href="#tree" x="350" y="205"/>
+        <path d="M207 106l12 12m0-12-12 12" transform="translate(-30 -25)" stroke="#ab3423" stroke-width="5"/>
+        <path d="M210 164l12 6-12 6Zm74 0 12 6-12 6Z" fill="#126254"/>
+      </svg>
+      <figcaption>Один путь закрыт. Успеет ли уголь через второй переход?</figcaption>
+      <nav aria-label="Разобрать схему"><a href="#economy-trade">Сравнить пути</a><a href="#borders-customs">Проверить посты</a></nav>
+    </figure>
+  </template>
+  <template id="neighbors">
+    <figure class="diagram">
+      <figcaption>Выберите республику, чтобы увидеть соседей</figcaption>
+      <div class="seats"></div>
+      <output aria-live="polite"></output>
+      <p>Рамка с точкой обозначает место игрока. Крайние места каждого ряда тоже граничат друг с другом.</p>
+    </figure>
+  </template>
+  <template id="clocks">
+    <figure class="diagram">
+      <figcaption>Пример: за пять суток отсутствия</figcaption>
+      <ol class="timeline">
+        <li><strong>Через 10 часов</strong> Готов склад на два активных часа, если материалы поступали без перебоев.</li>
+        <li><strong>Через 18 часов</strong> На карте прошёл квартал. Наступил срок пересмотра решений.</li>
+        <li><strong>Через 72 часа</strong> Прошёл игровой год. В сводке появятся итоги выбранного пути.</li>
+        <li><strong>Через 120 часов</strong> Управление переходит боту. За это время в матче прошло 20 месяцев.</li>
+      </ol>
+      <p>Пример начинается на границе года. Расчёт: 6 часов за месяц и скорость работы 20% по поручению.</p>
+    </figure>
+  </template>
+</body>
+</html>
