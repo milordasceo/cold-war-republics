@@ -5,6 +5,12 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Inactive player handling
+- When a player is inactive, their republic continues to develop on its own in a limited economic mode focused on self-sufficiency (minimal trade).
+- It behaves like a low-capability bot centered on internal supply rather than expansion or aggression.
+- If the player does not log in for **5 real days**, the republic fully converts into a regular bot and is controlled by the standard bot AI from that point.
+- **Rationale**: Keeps the map populated and functional during temporary absences without harshly punishing players, while ensuring long-term inactive slots become proper bots.
+
 ### Bot opinion formation after year 2
 - For the first 2 years, bots simply develop themselves and treat all neighbors neutrally.
 - After year 2, opinion toward a specific neighbor is formed based on the interactions that occurred during those 2 years (if any).
