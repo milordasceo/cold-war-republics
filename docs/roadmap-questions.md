@@ -39,19 +39,19 @@ These conditions together mean the republic has become a stable, self-sufficient
 Exact thresholds, duration required to hold the conditions, and precise definition of “full border control” remain open for later refinement.
 
 ### 1.2 Time system & session pacing
-**Status:** Major revision in progress
+**Status:** Direction set (details open)
 
-**Previous rule (cancelled as primary):** 1 real day = 6 in-game months, continuous unpausable time.
+**Model (2026-12-21):**
 
-**New direction (2026-12-21):**
-Players should be able to play 2–3 hours per real day and achieve meaningful progress and make decisions during that session. The game must not feel like pure WRSR, where buildings construct in the background and little happens while you are away.
+Hybrid active / offline system:
 
-Possible approaches under discussion:
-- Shift away from heavy continuous macro simulation toward more decision-driven gameplay.
-- Hybrid: some systems run in the background, but the core loop is about making choices that have visible effects within a session.
-- Move from pure macro control toward micro or “mini” control of key systems.
+- **While the player is actively online** and managing the game (construction, logistics, operations): progress is faster. Speed depends on the player’s efficiency and the quality of their infrastructure.
+- **Before logging off**, the player can set instructions / tasks for their party / government. These continue to execute while the player is away.
+- **While offline**, the same tasks progress, but significantly slower (example given: ~5× slower than when the player is actively present).
 
-**Open:** Exact time ratio, whether construction and logistics are still fully simulated, and how much agency the player has in a single 2–3 hour session.
+In a 2–3 hour active session the player should be able to accomplish something meaningful: a border military operation, construction of several buildings, setting up or adjusting logistics routes, diplomatic actions, etc.
+
+**Open:** Exact speed ratio between active and offline modes, what kinds of tasks can be queued for offline execution, and how much player intervention is required for complex operations.
 
 ### 1.3 Blocs — basic existence and number
 **Status:** Open
