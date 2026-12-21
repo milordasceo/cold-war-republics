@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Documentation sync — multiplayer, economy, bots, citizens
+- Updated `docs/multiplayer/README.md` to reflect fixed single territory size (~50% smaller than WRSR) and hybrid active/offline time system (instead of the old fixed 1 day = 6 months continuous real-time model). Added inactive player rules (limited self-sufficiency mode → full bot after 5 real days).
+- Updated `docs/economy/README.md` with refined helicopter/airlift rules (~3× market price, small volume, requires actual aircraft ownership).
+- Updated `docs/bots/README.md` with detailed post-year-2 opinion formation (based on interactions, buffer events, trade, and global bloc pressure).
+- Updated `docs/citizens/README.md` with basic needs, mandatory migration (not fully preventable), and confirmation of conditional neighbor influence on loyalty.
+- **Rationale**: Keep all documentation files consistent with the decisions recorded in the roadmap and this changelog. Previous versions of these files had become outdated as decisions evolved.
+
 ### Events, goals, and development paths
 - In-game events and goals form a core line of the game. The player should never log in without a clear, achievable purpose.
 - There must always be a goal so the player does not feel lost or bored.
