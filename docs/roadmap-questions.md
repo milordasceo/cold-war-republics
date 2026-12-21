@@ -350,6 +350,12 @@ Core principle:
 Exact implementation approach (aggregated groups, statistical models, limited individual agents, etc.) will be refined later.
 
 ### 4.3 Modding / custom scenarios
+**Status:** Deferred to later
+
+**Decision (2026-12-21):**
+
+Modding support and custom scenarios are deferred to a later stage of development. Not a priority for the initial design phase.
+
 ### 4.4 Spectator / replay support
 ### 4.5 Seasonal or event-driven rule variations
 
@@ -385,3 +391,4 @@ Exact implementation approach (aggregated groups, statistical models, limited in
 - Helicopter/airlift: ~3× market price, small volume, requires actual aircraft ownership by one of the parties. Supporting emergency option.
 - Onboarding: staged, guided start from a small self-regulating settlement. Avoid WRSR-style micro-hell and minimal tutorial. Daily playtime soft limit under consideration.
 - Citizen simulation: not ultra-deep individual life stories. Lightweight enough for performance, but sufficient for statistics and mood/loyalty effects.
+- Modding / custom scenarios: deferred to later.
