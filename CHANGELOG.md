@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Citizen needs and migration
+- Citizen needs are basic and logical, not overdone with macro systems like pollution.
+- Important needs include: access to medicine, safety/crime level, supply satisfaction (enough shops with sufficient food and clothing). Optional light mechanics such as alcohol are possible.
+- Needs should be important enough that the player must pay attention to them, but not excessive.
+- Migration is a mandatory mechanic. If citizens are highly dissatisfied, they can cross the border. Cannot be fully prevented — illegal crossing is possible. Legal crossing through main customs can be restricted via laws.
+- A dedicated laws system is required and will be discussed separately.
+- **Rationale**: Makes citizen satisfaction a meaningful concern without turning the game into a heavy social simulation, while adding realistic population movement and a clear role for laws.
+
 ### Internal logistics depth
 - Production chains must be meaningful but not micro-heavy. Avoid deep conveyor, precise routing, water, and sewage micromanagement.
 - You cannot build a single building that instantly produces complex finished goods (e.g. assault rifles).
