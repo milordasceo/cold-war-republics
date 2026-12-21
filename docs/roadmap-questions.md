@@ -1,121 +1,113 @@
-# Roadmap of Ideas & Mechanics — Open Questions
+# Roadmap of Ideas & Mechanics — Questions by Levels
 
-This file lists open design questions. Each entry includes a concrete proposal based on existing documentation.
+This file is the single source of open design questions.
 
-Questions are asked one at a time. After each answer the file and related docs are updated.
+Questions are organized by **levels**:
+- **Level 1** — Surface / foundational (must be closed before going deeper)
+- **Level 2** — Core systems
+- **Level 3** — Detailed mechanics
+- **Level 4** — Deep / edge / polish
 
-## Status
-
-- [x] Economy & Logistics under border pressure
-- [x] Citizens, jobs, and loyalty
-- [x] Bot personalities and decision-making
-- [x] Global meta-layer coupling (cancelled)
-- [ ] Victory conditions
-- [ ] Reconnaissance tools and costs
-- [ ] Late-game progression
-- [x] World map and multiplayer foundations (parameters defined)
+Rules:
+- Ask **one question at a time**.
+- Finish all open Level 1 questions before starting Level 2, and so on.
+- After each answer, update this file and the relevant documentation.
 
 ---
 
-## 1. Economy & Logistics under border pressure
+## Level 1 — Surface / Foundational
 
-**Decision (corrected 2026-12-19):**
+These define the overall shape of the game. Almost everything else depends on them.
 
-For the first **1–3 in-game years** trade with neighbors through customs exists and functions normally, but **relations and exchange terms cannot be changed**. Whatever trade conditions exist at the start remain fixed. If the player did not prepare favorable flows or internal buffers early — they are late.
-
-Additionally, a **very expensive helicopter airlift** option exists for emergency resource deliveries (bypassing customs and ground routes). High cost makes it a last-resort tool rather than a regular supply method.
-
-No special “rapid rerouting tools” beyond classic manual reorganization.
-
-**Status:** Decided
-
----
-
-## 2. Citizens, jobs, and loyalty
-
-**Decision (2026-12-19):**
-
-Fixed (assigned) workplaces are desirable, provided they do not significantly hurt performance. The system should be implemented carefully with this constraint in mind.
-
-Loyalty is primarily driven by living standards (and ideology). Neighbor influence on loyalty is **not automatic**. It is felt only when:
-- a tourist agreement exists with that neighbor, or
-- the neighbor is conducting active propaganda toward your citizens.
-
-Hostage/coercion mechanics remain deferred.
-
-**Status:** Decided
-
----
-
-## 3. Bot personalities and decision-making
-
-**Decision (2026-12-20):**
-
-Bots start **moderately developed**, at minimum with extraction of at least one raw resource. They form the basic international trade from the start of the match.
-
-After **2 in-game years** they develop bloc preferences (West/East) and a defined aggression level toward neighbors.
-
-Before year 2 they are primarily economic actors.
-
-**Status:** Decided
-
----
-
-## 4. Global meta-layer coupling
-
-**Decision (2026-12-20):**
-
-The shared-world / multi-region meta-layer is **cancelled**. Focus shifts to a single match that can support more than 5 participants.
-
-**Status:** Cancelled
-
----
-
-## 5. Victory conditions
-
-**Proposal:**
-
-No hard victory inside a match. Success is measured by survival + economic strength + optional secret objectives (e.g. “control two customs points”, “achieve self-sufficiency by year X”). Meta-ranking aggregates these across the season.
-
-Question: Prefer pure sandbox with soft goals, or include at least one clear match-ending condition?
-
+### 1.1 Victory conditions
 **Status:** Open
 
----
+**Context:** Matches run in real time (1 real day = 6 in-game months), start with ≥3 players, up to 15 total, and can continue for a long time.
 
-## 6. Reconnaissance tools and costs
+**Question:** Should a match have a clear ending condition (victory points, domination, time limit, or combination), or is it a pure ongoing sandbox where players just measure success by economic strength, controlled customs, and soft goals?
 
-**Proposal:**
-
-Baseline 200 m beyond buffer. Observation posts and agents extend this gradually. Aerial recon and later satellites give broader but lower-detail coverage. Military border control already grants 500 m. Costs scale with range and detail.
-
-Question: Should the first reconnaissance tools be available early (cheap posts) or gated behind mid-game technology?
-
+### 1.2 Match duration
 **Status:** Open
 
----
+**Context:** Time cannot be paused or accelerated. 1 real day = 6 in-game months.
 
-## 7. Late-game progression
+**Question:** Does a match have a maximum duration (e.g. 2–4 real months / fixed number of in-game years), or does it continue indefinitely until players leave or a victory condition is met?
 
-**Proposal:**
-
-After ~1980 introduce Cold War events, new vehicle generations, and escalating bloc pressure that force the player to adapt logistics and border strategy rather than simply optimize an already-built republic.
-
-Question: What is the primary driver of late-game challenge — external events, internal decay, or neighbor aggression?
-
+### 1.3 Blocs — basic existence and number
 **Status:** Open
 
+**Context:** Blocs are mentioned as part of the Cold War context. Joining must be conscious and non-trivial. Bots develop preferences after 2 years.
+
+**Question:** Are there exactly two blocs (West / East), or can there be more (or none forced)? Is non-alignment a fully supported third path from the start?
+
+### 1.4 Reconnaissance — baseline availability
+**Status:** Open
+
+**Context:** Visibility is full in the buffer, 200 m beyond it by default, 500 m after full border control. Further vision requires reconnaissance.
+
+**Question:** Are the first reconnaissance tools (observation posts, basic agents) available from the early game, or are they gated behind mid-game technology / research?
+
+### 1.5 Late-game pressure driver
+**Status:** Open
+
+**Context:** The game should avoid pure late-game optimization stagnation.
+
+**Question:** What is the primary source of challenge in the late game — external Cold War events, increasing neighbor aggression, internal decay (loyalty, infrastructure aging, resource depletion), or a mix?
+
 ---
 
-## 8. World map and multiplayer foundations
+## Level 2 — Core Systems
 
-**Parameters (2026-12-20):**
+To be asked only after Level 1 is closed.
 
-- Single match with up to **15 participants** (including bots).
-- Territory size can differ slightly; chosen at join time.
-- Basic resources available to all; rare resources in normal or small quantities.
-- Every republic has **3 to 5 borders**.
-- Fair positioning: no systematic center advantage.
-- Blocs remain conscious and non-trivial to join; inactive players can be replaced.
+### 2.1 Technology & research
+How does the technology tree work? Is research time-based, resource-based, or both? Does bloc membership unlock or restrict technologies?
 
-**Status:** Parameters defined
+### 2.2 Military units and capabilities
+What concrete military units exist beyond border forces and strongpoints? What can they actually do (block roads, capture buildings, raid, hold ground)?
+
+### 2.3 Internal logistics depth
+How deep should the internal production chains, transport, and utility systems be compared to WRSR? What is explicitly simplified?
+
+### 2.4 Citizen needs and migration
+Which citizen needs are simulated (food, housing, heating, goods, culture, ideology)? Can citizens migrate between republics?
+
+### 2.5 Map generation constraints
+What are the hard rules for map generation to guarantee 3–5 borders per republic while supporting two territory sizes?
+
+---
+
+## Level 3 — Detailed Mechanics
+
+### 3.1 Sabotage and counter-intelligence
+### 3.2 Illegal routes and smuggling consequences
+### 3.3 Hostage / coercion mechanics (deferred)
+### 3.4 Propaganda and tourism effects in detail
+### 3.5 Bot decision-making details after year 2
+### 3.6 Inactive player replacement rules
+### 3.7 Helicopter airlift exact costs and limits
+
+---
+
+## Level 4 — Deep / Edge / Polish
+
+### 4.1 UI / onboarding principles to fix WRSR complaints
+### 4.2 Performance constraints (especially citizen simulation)
+### 4.3 Modding / custom scenarios
+### 4.4 Spectator / replay support
+### 4.5 Seasonal or event-driven rule variations
+
+---
+
+## Already Decided (for reference)
+
+- No global meta-layer. Single match only.
+- Up to 15 participants, 3–5 borders each.
+- Territory sizes: Medium (−50% WRSR), Large (−20% WRSR).
+- Match starts at ≥3 humans. Time is real-time, unpausable, 1 real day = 6 in-game months. Late join window: 5 real days.
+- Early trade terms fixed for 1–3 years. Expensive helicopter emergency supply.
+- Fixed workplaces desired if performance allows.
+- Loyalty mainly from living standards; neighbor influence only via tourism or propaganda.
+- Bots start moderately developed, form basic trade immediately, gain bloc preferences and aggression after 2 years.
+- Buffer 800–1500 m, customs 2–4, border movement via diplomacy (every 3 months, stepwise) or military capture of customs + strongpoint.
+- Escalation: blocking first, then capture. Illegal routes balanced by cost and detection only.
