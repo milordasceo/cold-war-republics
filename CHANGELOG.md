@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Military system — infantry equipment focus
+- Military stays realistic for a small republic. No tanks or heavy vehicles — production cycle is too large.
+- Core: infantry equipment (helmets, body armor, assault rifles). These can only be produced domestically or purchased from allies who produced them. Cannot be bought from bots or neutral sources.
+- Additional: light support weapons (grenade launchers, mortars), vehicle modifications (mounting grenade launchers on cars for mobile fire groups), armored infantry transport, mines and hand grenades.
+- Military is a supporting layer for border control and local pressure, not a full army simulation.
+- **Rationale**: Keeps military relevant and interesting without turning the game into a full RTS or requiring unrealistic industrial capacity for a small republic.
+
 ### Technology & research system
 - Technologies unlock only after constructing specific technology-related buildings (universities are mainly for higher education and internal development).
 - Some technologies can only be developed jointly (with other players or bots). Certain advanced technologies cannot be obtained solo — creates an interaction hook.
