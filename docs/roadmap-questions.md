@@ -248,6 +248,21 @@ This remains a small mechanic, not a major system. Exact negotiation options and
 Exact costs, strength of effects, and specific propaganda options will be refined later.
 
 ### 3.5 Bot decision-making details after year 2
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Bots form opinions toward neighbors after the first 2 years based on interactions and broader events.
+
+Core rules:
+- For the first 2 years, bots simply develop themselves and treat all neighbors neutrally.
+- After year 2, opinion toward a specific neighbor is formed based on the interactions that occurred during those 2 years (if any).
+- If there was little or no interaction, opinion forms with a random probability component.
+- Strong local factors that influence opinion: events in the buffer zone and the nature of trade relations.
+- Global factors also matter. Example: if the bot is in one bloc and the player is in the opposing bloc, and the player’s bloc mates begin military actions against the bot’s bloc mates elsewhere on the map, the bot’s attitude toward the player should shift accordingly (creating pressure to act against the player even if direct relations were previously neutral).
+
+Opinion formation is grounded in realistic interaction history and wider geopolitical pressure. Exact weights and formulas will be refined later.
+
 ### 3.6 Inactive player replacement rules
 ### 3.7 Helicopter airlift exact costs and limits
 ### 3.8 Laws system
@@ -303,3 +318,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Illegal routes: player-built (mainly tunnels, also bribes or camouflaged openings). Limited volume smuggling at 2–3× market price + discovery risk. Supporting option, not a mega-mechanic.
 - Hostages: small mechanic on buffer building capture. Workers taken hostage, negotiation follows (border adjustment, return building, resources/money, obligations). Buffer always has important shared resource worth capturing.
 - Propaganda: important internal tool for managing population mood (can justify military actions, influence activities like sports). External propaganda is weaker and blocked by laws against foreign broadcasting. Tourism is a full mechanic with attractiveness for neighbors and the map.
+- Bots after year 2: form opinions based on 2 years of interactions (or randomly if none). Strongly influenced by buffer events and trade. Global bloc conflicts also shift attitudes even without direct interaction.
