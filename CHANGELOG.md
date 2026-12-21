@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Further documentation expansion
+- Expanded all remaining `docs/borders/` subfiles (`visibility.md`, `customs.md`, `conflict-escalation.md`, `buffer-zone.md`) with full current rules including schematic reconnaissance, space recon as joint bloc project, shared buffer resource, and hostage connection.
+- Updated `docs/borders/README.md` summary to match the expanded subfiles.
+- Created `docs/military/README.md` covering infantry equipment focus, sabotage/counter-intelligence as a dedicated realistic system, and late-game escalation.
+- Created `docs/diplomacy/README.md` covering optional blocs, propaganda (strong internal / weak external), tourism as a full mechanic, and the core events/goals system with yearly path reviews.
+- Updated root `README.md` structure table to include the new military and diplomacy folders.
+- **Rationale**: Continue moving all accepted decisions into the correct thematic files with full detail so the documentation remains consistent and usable.
+
 ### Documentation cleanup and expansion
 - Removed outdated flat files (`docs/01-vision-and-pillars.md`, `docs/02-core-loop.md`, `docs/09-multiplayer-structure.md`, `docs/10-bots-and-ai.md`, and others) that were superseded by the thematic folder structure.
 - Expanded `docs/borders/illegal-routes.md` with full current rules (player-built tunnels/bribes/openings, 2–3× cost, discovery risk, supporting role).
