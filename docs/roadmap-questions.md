@@ -215,7 +215,21 @@ Core rules:
 
 Exact construction costs, throughput numbers, and discovery formulas will be refined later.
 
-### 3.3 Hostage / coercion mechanics (deferred)
+### 3.3 Hostage / coercion mechanics
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Small, supporting hostage mechanic tied to capturing buildings in the buffer zone.
+
+Core rules:
+- When armed forces capture a building in the buffer, the workers present are automatically taken as hostages. Workers do not meaningfully resist armed personnel (regardless of whether the infantry has full equipment, only rifles, or even just pistols).
+- After capture, a negotiation phase begins with the opposing player.
+- Possible terms for releasing hostages (examples): border adjustment / redesignation, returning the building, payment in resources or money, obligations (e.g. not exporting a certain resource for a period).
+- To make buffer captures worthwhile, the buffer zone always contains at least one important shared resource. The resource deposit can run across the border line (available to both sides). It is significantly cheaper and more efficient to extract and process locally than to buy on the market.
+
+This remains a small mechanic, not a major system. Exact negotiation options and resource types will be refined later.
+
 ### 3.4 Propaganda and tourism effects in detail
 ### 3.5 Bot decision-making details after year 2
 ### 3.6 Inactive player replacement rules
@@ -271,3 +285,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Laws: mandatory full mechanic (internal + external policy). Society reacts based on satisfaction. Detailed design deferred to the end.
 - Sabotage & counter-intelligence: separate realistic system with dedicated UI and statistics. Operations require preparation and carry risk. Countered by security investment. Supporting layer, not pure military game.
 - Illegal routes: player-built (mainly tunnels, also bribes or camouflaged openings). Limited volume smuggling at 2–3× market price + discovery risk. Supporting option, not a mega-mechanic.
+- Hostages: small mechanic on buffer building capture. Workers taken hostage, negotiation follows (border adjustment, return building, resources/money, obligations). Buffer always has important shared resource worth capturing.
