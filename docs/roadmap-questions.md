@@ -22,11 +22,11 @@ These define the overall shape of the game. Almost everything else depends on th
 ### 1.1 Victory conditions
 **Status:** Direction set (details open)
 
-**Decision direction (2026-12-21):**
+**Decision direction (2026-12-21, updated):**
 
 Victory is mandatory and long-term. It requires a combination of:
 
-1. **Full self-sufficiency** as the baseline. Everything needed must either be produced inside the republic or reliably supplied by **bloc allies** (not from neutral or hostile sources).
+1. **Full self-sufficiency** as the baseline. Everything needed must either be produced inside the republic or reliably supplied through stable trade relations (bloc allies are one option, but not the only one). Solo self-sufficiency must be a fully viable path.
 2. **Full border control**. The republic fully controls its borders and the buffer zone so that an attack or capture of the buffer is effectively impossible. This implies prepared forces, reconnaissance, and infrastructure.
 
 These conditions together mean the republic has become a stable, self-sufficient entity that cannot be easily undermined from outside.
@@ -34,7 +34,7 @@ These conditions together mean the republic has become a stable, self-sufficient
 **Visibility:**
 - All players see a public information sheet with high-level status: checkmarks for which goods are “sufficient” and what is being exported. Exact quantities are not shown to outsiders.
 - The player sees full detailed statistics for their own republic.
-- Allies see more detailed information about each other than non-allies do.
+- Allies (if any) see more detailed information about each other than non-allies do.
 
 Exact thresholds, duration required to hold the conditions, and precise definition of “full border control” remain open for later refinement.
 
@@ -53,12 +53,16 @@ In a 2–3 hour active session the player should be able to accomplish something
 
 **Open:** Exact speed ratio between active and offline modes, what kinds of tasks can be queued for offline execution, and how much player intervention is required for complex operations.
 
-### 1.3 Blocs — basic existence and number
-**Status:** Open
+### 1.3 Blocs
+**Status:** Direction set
 
-**Context:** Blocs are mentioned as part of the Cold War context. Joining must be conscious and non-trivial. Bots develop preferences after 2 years.
+**Decision (2026-12-21):**
 
-**Question:** Are there exactly two blocs (West / East), or can there be more (or none forced)? Is non-alignment a fully supported third path from the start?
+Blocs are **optional**. Players are not required to join a bloc. They can trade with both sides (or any combination of neighbors) and maintain normal relations with everyone. Non-alignment is a fully supported path.
+
+Victory conditions must allow a fully solo path to victory (self-sufficiency without relying on bloc allies).
+
+Bots may still develop preferences over time, but this does not force human players into blocs.
 
 ### 1.4 Reconnaissance — baseline availability
 **Status:** Open
@@ -131,4 +135,5 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Bots start moderately developed, form basic trade immediately, gain bloc preferences and aggression after 2 years.
 - Buffer 800–1500 m, customs 2–4, border movement via diplomacy (every 3 months, stepwise) or military capture of customs + strongpoint.
 - Escalation: blocking first, then capture. Illegal routes balanced by cost and detection only.
-- Victory direction: full self-sufficiency (internal or bloc-supplied) + full border control.
+- Victory direction: full self-sufficiency (internal or via stable trade) + full border control. Solo path is viable.
+- Blocs are optional. Non-alignment is fully supported.
