@@ -5,6 +5,12 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Questions roadmap restructured
+- Created a multi-level questions file (`docs/roadmap-questions.md`).
+- Levels: 1 (surface/foundational), 2 (core systems), 3 (detailed mechanics), 4 (deep/edge).
+- Rule: finish all Level 1 questions before proceeding to Level 2, and so on.
+- One question at a time.
+
 ### High-level genre mix
 - Overall description: a mix of *Workers & Resources: Soviet Republic* (deep planned economy and logistics), *Call of War* (real-time multiplayer match structure, joining, blocs, and persistent real-time progression), and classic RTS elements (direct border pressure, limited combat, and tactical decisions on the map).
 - **Rationale**: Provides a clear high-level positioning for the design.
