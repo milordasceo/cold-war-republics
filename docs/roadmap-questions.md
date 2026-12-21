@@ -196,6 +196,25 @@ Core principles:
 Exact operation list, costs, success formulas, and UI layout will be refined later.
 
 ### 3.2 Illegal routes and smuggling consequences
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Illegal routes are player-initiated constructions, not something citizens build themselves for migration (citizen illegal crossing is a separate probability-based process).
+
+Core rules:
+- Player can build illegal routes, primarily tunnels. Other options: bribing customs officials or creating camouflaged openings in the border fence.
+- These routes allow limited illegal import of needed goods. Volume is significantly smaller than official trade.
+- Cost is high: 2–3× market price, plus a chance the channel is discovered and burned.
+- Not a mega-mechanic — an existing supporting option that has real impact when used, but is moderately complex (preparation, risk, limited throughput).
+
+**Additional grounded suggestions (fitting existing systems):**
+- Discovery risk increases if the neighbor invests in border security / patrols / counterintelligence.
+- A burned route can temporarily damage relations and raise detection chances on other routes for a period.
+- Can also be used for limited export of restricted goods or movement of agents (ties into sabotage/counter-intelligence without expanding the system).
+
+Exact construction costs, throughput numbers, and discovery formulas will be refined later.
+
 ### 3.3 Hostage / coercion mechanics (deferred)
 ### 3.4 Propaganda and tourism effects in detail
 ### 3.5 Bot decision-making details after year 2
@@ -251,3 +270,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Citizen needs: basic and logical (medicine, safety, supply of food/clothes, etc.). Migration is mandatory and cannot be fully stopped (illegal crossing possible; legal crossing restricted by laws).
 - Laws: mandatory full mechanic (internal + external policy). Society reacts based on satisfaction. Detailed design deferred to the end.
 - Sabotage & counter-intelligence: separate realistic system with dedicated UI and statistics. Operations require preparation and carry risk. Countered by security investment. Supporting layer, not pure military game.
+- Illegal routes: player-built (mainly tunnels, also bribes or camouflaged openings). Limited volume smuggling at 2–3× market price + discovery risk. Supporting option, not a mega-mechanic.
