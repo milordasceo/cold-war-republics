@@ -5,6 +5,16 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Events, goals, and development paths
+- In-game events and goals form a core line of the game. The player should never log in without a clear, achievable purpose.
+- There must always be a goal so the player does not feel lost or bored.
+- Goals are always achievable.
+- Mini-goals exist across different domains: internal republic problems or opportunities, external relations, trade, military, production, etc.
+- The player initiates or chooses a direction (military, diplomatic, trade, economic, internal, production, etc.). The game proposes options to pursue.
+- The chosen development path is reviewed and adjusted yearly. New proposals appear for which direction to develop further.
+- There should be some overarching goal — either inter-bloc or individual for each player. This needs careful design.
+- **Rationale**: Ensures continuous direction and engagement so players always have something meaningful to pursue and are less likely to drop off due to lack of clear goals.
+
 ### Spectator / replay support
 - Spectator mode and replay support are deferred to a later stage of development. Not a priority for the initial design phase.
 - **Rationale**: Focus first on core multiplayer gameplay and systems before adding spectator and replay features.
