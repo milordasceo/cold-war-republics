@@ -5,6 +5,18 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Territory size — fixed single size
+- Variable territory sizes cancelled.
+- All republics have the **same territory size**: approximately 50% smaller than a standard *Workers & Resources: Soviet Republic* map.
+- **Rationale**: WRSR maps are too large for a multiplayer match with up to 15 republics. A uniform smaller size keeps the focus on borders, diplomacy, and manageable logistics.
+
+### Map generation constraints
+- Map generation must guarantee every republic has **between 3 and 5 borders** with neighboring republics.
+- Up to 15 participants (humans + bots) on one shared map.
+- Territories are roughly equal in area. Layout can be generated via Voronoi / irregular polygon division or a constrained grid so that no republic is isolated or has extreme neighbor counts.
+- Starting positions should be comparable (no systematic center advantage).
+- **Rationale**: Ensures fair and interesting neighbor relations for all participants without extreme isolation or overcrowding.
+
 ### Citizen needs and migration
 - Citizen needs are basic and logical, not overdone with macro systems like pollution.
 - Important needs include: access to medicine, safety/crime level, supply satisfaction (enough shops with sufficient food and clothing). Optional light mechanics such as alcohol are possible.
