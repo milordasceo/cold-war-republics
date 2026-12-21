@@ -127,7 +127,18 @@ Additional capabilities:
 The military is a supporting layer for border control and local pressure, not a full army simulation.
 
 ### 2.3 Internal logistics depth
-How deep should the internal production chains, transport, and utility systems be compared to WRSR? What is explicitly simplified?
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Production chains must be meaningful but not micro-heavy. Avoid deep conveyor, precise routing, water, and sewage micromanagement.
+
+Core principle:
+- You cannot build a single building that instantly produces complex finished goods (e.g. assault rifles).
+- Chains exist: iron ore mining → smelting into steel (requires ore + coal) → intermediate products → finished goods.
+- Complex items (such as assault rifles) require either multiple factories or a modular factory with several blocks (e.g. 3–4 modules producing different components: stocks, mechanisms, etc.).
+
+The goal is enough depth to make planning and investment feel rewarding, without the tedium of low-level logistics simulation.
 
 ### 2.4 Citizen needs and migration
 Which citizen needs are simulated (food, housing, heating, goods, culture, ideology)? Can citizens migrate between republics?
@@ -177,3 +188,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Late game: escalating Cold War pressure and increasing military presence starting from year 2–3. Game does not become pure military strategy.
 - Technology: requires specific buildings, costs money, sequential prerequisites, some tech only joint, moderate benefit from ally cooperation without free full sharing.
 - Military: infantry equipment focus (helmets, armor, rifles), light support (mortars, grenade launchers), vehicle modifications, mines/grenades. No tanks. Local or ally production only.
+- Logistics: meaningful production chains and modular factories, but no heavy micro-management of conveyors, water, or sewage.
