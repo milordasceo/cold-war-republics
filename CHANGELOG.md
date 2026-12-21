@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Citizen simulation depth
+- Citizen simulation should not be ultra-deep individual life simulation.
+- Avoid resource-heavy per-citizen detail such as full life stories (birth → school → specific illnesses → university → relationships → moving → work → shopping trips → individual death events, etc.).
+- The goal is low computational cost on the player’s machine.
+- However, enough simulation is needed to correctly calculate statistics and the effects of mood/loyalty, needs satisfaction, migration pressure, etc.
+- The simulation should be designed to be lightweight while still supporting the necessary aggregate statistics and mood systems.
+- **Rationale**: Balances meaningful citizen-related systems (needs, loyalty, migration) with performance constraints so the game remains playable on typical hardware.
+
 ### Onboarding / UI principles
 - Onboarding must avoid the main pain points of *Workers & Resources: Soviet Republic*.
 - Problems to fix: extremely long and micro-heavy path (conveyors, power lines, water, sewage, precise placement) before reaching meaningful production; minimal tutorial that does not explain critical dependencies, leading to frequent demolish-and-restart.
