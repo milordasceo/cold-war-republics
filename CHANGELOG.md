@@ -5,6 +5,10 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Modding / custom scenarios
+- Modding support and custom scenarios are deferred to a later stage of development. Not a priority for the initial design phase.
+- **Rationale**: Focus first on core systems and gameplay loop before opening the game for external content creation.
+
 ### Citizen simulation depth
 - Citizen simulation should not be ultra-deep individual life simulation.
 - Avoid resource-heavy per-citizen detail such as full life stories (birth → school → specific illnesses → university → relationships → moving → work → shopping trips → individual death events, etc.).
