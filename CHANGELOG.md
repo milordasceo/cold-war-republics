@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Time system — hybrid active / offline model
+- While the player is actively online and managing the game, progress is faster and depends on the player’s efficiency and infrastructure quality.
+- Before logging off, the player can set instructions / tasks for their party / government. These continue while the player is away.
+- Offline progress of the same tasks is significantly slower (example: ~5× slower than active play).
+- In a 2–3 hour active session the player should accomplish something meaningful (border operation, several buildings, logistics adjustments, diplomatic actions, etc.).
+- **Rationale**: Gives active play clear value while still allowing the republic to continue developing when the player is offline, without turning the game into pure passive waiting.
+
 ### Time system & session pacing — major revision
 - Previous rule (1 real day = 6 in-game months, continuous unpausable time) is no longer the primary model.
 - New direction: players should be able to play 2–3 hours per real day and achieve meaningful progress and make decisions during that session.
