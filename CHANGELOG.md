@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Onboarding / UI principles
+- Onboarding must avoid the main pain points of *Workers & Resources: Soviet Republic*.
+- Problems to fix: extremely long and micro-heavy path (conveyors, power lines, water, sewage, precise placement) before reaching meaningful production; minimal tutorial that does not explain critical dependencies, leading to frequent demolish-and-restart.
+- Approach: staged, guided onboarding that starts with a small self-regulating settlement/village. Construction workers come from this settlement. Progress happens in clear stages with guidance; the game can suggest taking a break while things complete.
+- Avoid deep micro-management of conveyors, water, and sewage as core early-game requirements.
+- Additional idea under consideration: a daily playtime soft limit (e.g. around 5 hours per real day) to keep opportunities more balanced across players.
+- **Rationale**: Creates a smoother, more guided entry that focuses on meaningful decisions rather than punishing micro-management and incomplete tutorials.
+
 ### Helicopter / airlift supplies
 - Helicopter (or airplane) supplies are a costly emergency bypass option.
 - Cost is high — approximately **3×** the world market price. The expense must be strongly felt.
