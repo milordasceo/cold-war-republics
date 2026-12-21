@@ -5,6 +5,10 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Spectator / replay support
+- Spectator mode and replay support are deferred to a later stage of development. Not a priority for the initial design phase.
+- **Rationale**: Focus first on core multiplayer gameplay and systems before adding spectator and replay features.
+
 ### Modding / custom scenarios
 - Modding support and custom scenarios are deferred to a later stage of development. Not a priority for the initial design phase.
 - **Rationale**: Focus first on core systems and gameplay loop before opening the game for external content creation.
