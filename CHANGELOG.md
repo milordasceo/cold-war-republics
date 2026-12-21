@@ -5,6 +5,12 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Late-game pressure & escalation
+- Late game must remain interesting; interest should grow over time rather than become pure optimization.
+- From the **2nd or 3rd in-game year**, counteraction between players and blocs becomes a significant and escalating factor. Includes events and stages of Cold War escalation.
+- Military presence on the map increases gradually, but the game does **not** become a pure military strategy. Economic and logistical management remain central.
+- **Rationale**: Keeps the late game engaging through rising external pressure without shifting the core identity of the game away from planned economy and logistics.
+
 ### Reconnaissance & military development
 - Military development (including reconnaissance) is neither trivial nor extremely hard. It requires progressing through defined stages.
 - Baseline visibility beyond the buffer shows **schematic information only**: locations, building types, and production. Full graphical rendering of neighbor buildings is not shown (performance reasons).
