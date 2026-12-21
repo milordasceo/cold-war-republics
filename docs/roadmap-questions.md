@@ -141,7 +141,27 @@ Core principle:
 The goal is enough depth to make planning and investment feel rewarding, without the tedium of low-level logistics simulation.
 
 ### 2.4 Citizen needs and migration
-Which citizen needs are simulated (food, housing, heating, goods, culture, ideology)? Can citizens migrate between republics?
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Citizen needs are basic and logical, not overdone with macro systems like pollution.
+
+Examples of important needs:
+- Access to medicine.
+- Safety / crime level.
+- Supply satisfaction: enough shops with sufficient food and clothing.
+- Optional light mechanics such as alcohol.
+
+Needs should be important enough that the player must pay attention to them, but not excessive.
+
+**Migration:**
+- Mandatory mechanic.
+- Realistic: if citizens are highly dissatisfied, they can cross the border.
+- Cannot be fully prevented — illegal crossing is possible.
+- Legal crossing through main customs can be restricted via laws.
+
+**Note:** A dedicated laws system is required and should be discussed as a separate topic.
 
 ### 2.5 Map generation constraints
 What are the hard rules for map generation to guarantee 3–5 borders per republic while supporting two territory sizes?
@@ -157,6 +177,7 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 ### 3.5 Bot decision-making details after year 2
 ### 3.6 Inactive player replacement rules
 ### 3.7 Helicopter airlift exact costs and limits
+### 3.8 Laws system (new)
 
 ---
 
@@ -189,3 +210,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Technology: requires specific buildings, costs money, sequential prerequisites, some tech only joint, moderate benefit from ally cooperation without free full sharing.
 - Military: infantry equipment focus (helmets, armor, rifles), light support (mortars, grenade launchers), vehicle modifications, mines/grenades. No tanks. Local or ally production only.
 - Logistics: meaningful production chains and modular factories, but no heavy micro-management of conveyors, water, or sewage.
+- Citizen needs: basic and logical (medicine, safety, supply of food/clothes, etc.). Migration is mandatory and cannot be fully stopped (illegal crossing possible; legal crossing restricted by laws).
