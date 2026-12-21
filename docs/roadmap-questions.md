@@ -230,7 +230,23 @@ Core rules:
 
 This remains a small mechanic, not a major system. Exact negotiation options and resource types will be refined later.
 
-### 3.4 Propaganda and tourism effects in detail
+### 3.4 Propaganda and tourism
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+**Propaganda** is an important mechanic for managing the moods and sentiments of the population.
+
+- **Internal propaganda**: Strong influence. Can turn the population against a neighbor so that military operations are justified and supported by the people. Can also promote or discourage specific activities (e.g. sports — either encouraging sports development or reducing interest to lower spending on sports facilities).
+- **External propaganda**: Exists but has weaker influence. Requires an existing connection with the neighbor. Only works if the neighbor does not have a law banning foreign broadcasting. Can modestly affect the mood of the neighbor’s population.
+
+**Tourism** is a full mechanic of the game.
+- Players can develop tourism and increase tourist attractiveness.
+- Attractiveness applies to neighbors and more broadly across the map.
+- Tourism creates economic and social effects (visitor flows, revenue, influence on relations and loyalty under certain conditions).
+
+Exact costs, strength of effects, and specific propaganda options will be refined later.
+
 ### 3.5 Bot decision-making details after year 2
 ### 3.6 Inactive player replacement rules
 ### 3.7 Helicopter airlift exact costs and limits
@@ -286,3 +302,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Sabotage & counter-intelligence: separate realistic system with dedicated UI and statistics. Operations require preparation and carry risk. Countered by security investment. Supporting layer, not pure military game.
 - Illegal routes: player-built (mainly tunnels, also bribes or camouflaged openings). Limited volume smuggling at 2–3× market price + discovery risk. Supporting option, not a mega-mechanic.
 - Hostages: small mechanic on buffer building capture. Workers taken hostage, negotiation follows (border adjustment, return building, resources/money, obligations). Buffer always has important shared resource worth capturing.
+- Propaganda: important internal tool for managing population mood (can justify military actions, influence activities like sports). External propaganda is weaker and blocked by laws against foreign broadcasting. Tourism is a full mechanic with attractiveness for neighbors and the map.
