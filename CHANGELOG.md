@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Blocs — optional; solo victory supported
+- Blocs are **optional**. Players are not required to join a bloc.
+- Players can trade with both sides (or any combination of neighbors) and maintain normal relations with everyone.
+- Non-alignment is a fully supported path.
+- Victory conditions must allow a fully solo path to victory (self-sufficiency without relying on bloc allies).
+- **Rationale**: Keeps the game flexible and does not force geopolitical alignment as a requirement for progress or victory.
+
 ### Time system — hybrid active / offline model
 - While the player is actively online and managing the game, progress is faster and depends on the player’s efficiency and infrastructure quality.
 - Before logging off, the player can set instructions / tasks for their party / government. These continue while the player is away.
