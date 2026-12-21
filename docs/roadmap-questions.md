@@ -335,6 +335,20 @@ Our approach:
 Exact tutorial stages and the status of the daily limit will be refined later.
 
 ### 4.2 Performance constraints (especially citizen simulation)
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Citizen simulation should not be ultra-deep individual life simulation.
+
+Core principle:
+- Avoid resource-heavy per-citizen detail such as full life stories (birth → school → specific illnesses → university → relationships → moving → work → shopping trips → individual death events, etc.).
+- The goal is low computational cost on the player’s machine.
+- However, enough simulation is needed to correctly calculate statistics and the effects of mood/loyalty, needs satisfaction, migration pressure, etc.
+- The simulation should be designed to be lightweight while still supporting the necessary aggregate statistics and mood systems.
+
+Exact implementation approach (aggregated groups, statistical models, limited individual agents, etc.) will be refined later.
+
 ### 4.3 Modding / custom scenarios
 ### 4.4 Spectator / replay support
 ### 4.5 Seasonal or event-driven rule variations
@@ -370,3 +384,4 @@ Exact tutorial stages and the status of the daily limit will be refined later.
 - Inactive players: republic continues in limited economic self-sufficiency mode. After 5 real days of absence it fully converts to a regular bot.
 - Helicopter/airlift: ~3× market price, small volume, requires actual aircraft ownership by one of the parties. Supporting emergency option.
 - Onboarding: staged, guided start from a small self-regulating settlement. Avoid WRSR-style micro-hell and minimal tutorial. Daily playtime soft limit under consideration.
+- Citizen simulation: not ultra-deep individual life stories. Lightweight enough for performance, but sufficient for statistics and mood/loyalty effects.
