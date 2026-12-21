@@ -277,7 +277,21 @@ Core rules:
 
 This keeps the map populated and functional without punishing temporary absences too harshly, while ensuring long-term inactive slots become proper bots. Exact self-sufficiency priorities and conversion details will be refined later.
 
-### 3.7 Helicopter airlift exact costs and limits
+### 3.7 Helicopter / airlift supplies
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+Helicopter (or airplane) supplies are a costly emergency bypass option.
+
+Core rules:
+- Cost is high — approximately **3×** the world market price. The expense must be strongly felt.
+- Volume is small compared to regular ground trade.
+- The aircraft must actually exist: either the player owns the helicopters/planes, or the trading partner does. There is no abstract button that magically summons a helicopter from nowhere.
+- Alternative bypass options can exist, such as using a neighbor’s railway if it is already connected and available.
+
+This remains a supporting emergency tool rather than a regular logistics method. Exact volume limits, frequency restrictions, and aircraft production requirements will be refined later.
+
 ### 3.8 Laws system
 **Status:** Direction set (detailed design deferred to end)
 
@@ -333,3 +347,4 @@ Detailed list of laws, exact effects, costs, and interaction with other systems 
 - Propaganda: important internal tool for managing population mood (can justify military actions, influence activities like sports). External propaganda is weaker and blocked by laws against foreign broadcasting. Tourism is a full mechanic with attractiveness for neighbors and the map.
 - Bots after year 2: form opinions based on 2 years of interactions (or randomly if none). Strongly influenced by buffer events and trade. Global bloc conflicts also shift attitudes even without direct interaction.
 - Inactive players: republic continues in limited economic self-sufficiency mode. After 5 real days of absence it fully converts to a regular bot.
+- Helicopter/airlift: ~3× market price, small volume, requires actual aircraft ownership by one of the parties. Supporting emergency option.
