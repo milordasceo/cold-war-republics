@@ -74,12 +74,19 @@ Military development (including reconnaissance) is neither trivial nor extremely
 - Baseline visibility beyond the buffer (200 m, or 500 m with full border control) shows **schematic information only**: locations, building types, and what is produced. Full graphical rendering of neighbor buildings is not shown (to avoid performance issues).
 - Advanced space reconnaissance (satellites) is only available when a bloc has the capability to launch rockets into space. Satellite development and deployment is a joint bloc project — it cannot be done solo. Successful satellites provide broader reconnaissance coverage.
 
-### 1.5 Late-game pressure driver
-**Status:** Open
+### 1.5 Late-game pressure & escalation
+**Status:** Direction set
 
-**Context:** The game should avoid pure late-game optimization stagnation.
+**Decision (2026-12-21):**
 
-**Question:** What is the primary source of challenge in the late game — external Cold War events, increasing neighbor aggression, internal decay (loyalty, infrastructure aging, resource depletion), or a mix?
+Late game must remain interesting and not turn into pure optimization. Interest should grow over time.
+
+From the **2nd or 3rd in-game year**, counteraction between players and blocs becomes a significant factor and continues to escalate. This includes events and stages of Cold War escalation.
+
+Military presence on the map increases gradually over time, but the game does **not** become a pure military strategy. Economic and logistical management remain central; military pressure is an additional growing layer.
+
+### 1.5 status note
+Level 1 foundational questions are now all direction-set. Details will be refined in later levels.
 
 ---
 
@@ -141,3 +148,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Victory direction: full self-sufficiency (internal or via stable trade) + full border control. Solo path is viable.
 - Blocs are optional. Non-alignment is fully supported.
 - Reconnaissance: schematic only at baseline; space recon requires joint bloc project.
+- Late game: escalating Cold War pressure and increasing military presence starting from year 2–3. Game does not become pure military strategy.
