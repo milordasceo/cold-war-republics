@@ -363,7 +363,22 @@ Modding support and custom scenarios are deferred to a later stage of developmen
 
 Spectator mode and replay support are deferred to a later stage of development. Not a priority for the initial design phase.
 
-### 4.5 Seasonal or event-driven rule variations
+### 4.5 Events, goals, and development paths
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+In-game events and goals form a core line of the game. The player should never log in without a clear, achievable purpose.
+
+Core principles:
+- There must always be a goal so the player does not feel lost or bored.
+- Goals are always achievable.
+- Mini-goals exist across different domains: internal republic problems or opportunities, external relations, trade, military, production, etc.
+- The player initiates or chooses a direction (military, diplomatic, trade, economic, internal, production, etc.). The game proposes options to pursue.
+- The chosen development path is reviewed and adjusted yearly. New proposals appear for which direction to develop further.
+- There should be some overarching goal — either inter-bloc or individual for each player. This needs careful design.
+
+This system ensures continuous direction and engagement. Exact structure of yearly reviews, goal types, and the overarching goal will be refined later.
 
 ---
 
@@ -399,3 +414,4 @@ Spectator mode and replay support are deferred to a later stage of development. 
 - Citizen simulation: not ultra-deep individual life stories. Lightweight enough for performance, but sufficient for statistics and mood/loyalty effects.
 - Modding / custom scenarios: deferred to later.
 - Spectator / replay support: deferred to later.
+- Events & goals: core system. Always have achievable goals across domains. Player chooses a development path that is reviewed yearly. Overarching goal (individual or inter-bloc) to be designed.
