@@ -5,6 +5,15 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Technology & research system
+- Technologies unlock only after constructing specific technology-related buildings (universities are mainly for higher education and internal development).
+- Some technologies can only be developed jointly (with other players or bots). Certain advanced technologies cannot be obtained solo — creates an interaction hook.
+- All research costs money/resources. Progress speed depends on the number of educated people.
+- Joint research is funded by participants; more money accelerates progress.
+- Research is sequential — prerequisites are required (e.g. cannot start nuclear without uranium capability).
+- Cooperating with an ally who already has a relevant technology makes your research faster and slightly cheaper, but free unlimited technology sharing is not allowed.
+- **Rationale**: Creates meaningful player interaction around technology while preventing an overpowered “everyone researches different things and shares everything” meta.
+
 ### Late-game pressure & escalation
 - Late game must remain interesting; interest should grow over time rather than become pure optimization.
 - From the **2nd or 3rd in-game year**, counteraction between players and blocs becomes a significant and escalating factor. Includes events and stages of Cold War escalation.
