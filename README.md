@@ -24,6 +24,8 @@ Documentation is organized into thematic folders. Each folder contains a main `R
 | [docs/borders/](docs/borders/) | Buffer zone, customs, visibility, border movement, illegal routes, hostages |
 | [docs/economy/](docs/economy/) | Planned economy, production chains, transport, early fixed trade, airlifts |
 | [docs/citizens/](docs/citizens/) | Population, needs, loyalty, migration |
+| [docs/military/](docs/military/) | Infantry equipment, sabotage, counter-intelligence, local pressure |
+| [docs/diplomacy/](docs/diplomacy/) | Optional blocs, propaganda, tourism, events & goals |
 | [docs/multiplayer/](docs/multiplayer/) | Single match structure (up to 15), hybrid time, inactive players |
 | [docs/bots/](docs/bots/) | Bot starting conditions and post-year-2 opinion formation |
 | [docs/roadmap-questions.md](docs/roadmap-questions.md) | Multi-level open questions |
