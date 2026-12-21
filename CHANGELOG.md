@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Helicopter / airlift supplies
+- Helicopter (or airplane) supplies are a costly emergency bypass option.
+- Cost is high — approximately **3×** the world market price. The expense must be strongly felt.
+- Volume is small compared to regular ground trade.
+- The aircraft must actually exist: either the player owns the helicopters/planes, or the trading partner does. There is no abstract button that magically summons a helicopter from nowhere.
+- Alternative bypass options can exist, such as using a neighbor’s railway if it is already connected and available.
+- **Rationale**: Provides a realistic, expensive emergency logistics option that requires actual infrastructure investment rather than an abstract button.
+
 ### Inactive player handling
 - When a player is inactive, their republic continues to develop on its own in a limited economic mode focused on self-sufficiency (minimal trade).
 - It behaves like a low-capability bot centered on internal supply rather than expansion or aggression.
