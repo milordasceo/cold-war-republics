@@ -10,7 +10,9 @@ Early design / documentation phase. No code yet.
 
 ## Core Pitch
 
-You run a planned-economy republic during the Cold War. Your republic sits next to others (human players and AI bots). Between you is a configurable buffer zone where both sides can build, trade, and contest control. Beyond the buffer, visibility is limited and requires active reconnaissance. Diplomacy, trade, sabotage, and limited military pressure all matter.
+You run a planned-economy republic during the Cold War. Your republic sits next to others (human players and AI bots) on a single shared map (up to 15 participants). Between you is a configurable buffer zone where both sides can build, trade, and contest control. Beyond the buffer, visibility is limited and schematic by default. Diplomacy, trade, sabotage, limited military pressure, and continuous achievable goals all matter.
+
+Victory is long-term and requires full self-sufficiency (internal or via stable trade) plus full border control. Blocs are optional; solo victory is fully supported.
 
 ## Documentation Structure
 
@@ -19,33 +21,29 @@ Documentation is organized into thematic folders. Each folder contains a main `R
 | Folder | Topic |
 |--------|-------|
 | [docs/vision/](docs/vision/) | High-level vision, design pillars |
-| [docs/core-loop/](docs/core-loop/) | Core gameplay loop |
-| [docs/world-and-map/](docs/world-and-map/) | Map generation, resources, layout |
-| [docs/borders/](docs/borders/) | Buffer zone, customs, visibility, border movement, illegal routes |
-| [docs/economy/](docs/economy/) | Planned economy, production chains, transport |
-| [docs/citizens/](docs/citizens/) | Population, needs, loyalty |
-| [docs/diplomacy/](docs/diplomacy/) | Blocs, reputation, events |
-| [docs/military/](docs/military/) | Sabotage, border pressure, limited combat |
-| [docs/multiplayer/](docs/multiplayer/) | Match structure (3 humans + 2 bots), meta-layer |
-| [docs/bots/](docs/bots/) | Bot economy and behavior |
-| [docs/progression/](docs/progression/) | Goals, win conditions |
+| [docs/borders/](docs/borders/) | Buffer zone, customs, visibility, border movement, illegal routes, hostages |
+| [docs/economy/](docs/economy/) | Planned economy, production chains, transport, early fixed trade, airlifts |
+| [docs/citizens/](docs/citizens/) | Population, needs, loyalty, migration |
+| [docs/multiplayer/](docs/multiplayer/) | Single match structure (up to 15), hybrid time, inactive players |
+| [docs/bots/](docs/bots/) | Bot starting conditions and post-year-2 opinion formation |
+| [docs/roadmap-questions.md](docs/roadmap-questions.md) | Multi-level open questions |
 | [docs/glossary.md](docs/glossary.md) | Terms |
 
-**Decision log**: [CHANGELOG.md](CHANGELOG.md)  
-**Open questions roadmap**: [docs/roadmap-questions.md](docs/roadmap-questions.md)
+**Decision log**: [CHANGELOG.md](CHANGELOG.md)
 
 ## Principles
 
 - Document decisions, not just features.
 - Prefer clarity and realism over pure fantasy.
-- Address known pain points of similar games (onboarding, feedback, logistics AI, late-game stagnation).
+- Address known pain points of similar games (onboarding, feedback, logistics micro, late-game stagnation).
 - Keep military and conflict *local* and logistics-affecting rather than full RTS.
+- Always provide achievable goals so the player has clear direction.
 
 ## Workflow
 
 After each design discussion:
-1. Update relevant feature files and the folder’s main README.
-2. Update higher-level docs (vision, core loop, etc.) if the change affects them.
+1. Update relevant feature files and the folder’s main README with full details.
+2. Update higher-level docs (vision, etc.) if the change affects them.
 3. Add an entry to `CHANGELOG.md`.
 4. Update the roadmap questions file.
 5. Update this README only if the overall structure or pitch changes.
