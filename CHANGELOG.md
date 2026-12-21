@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Documentation cleanup and expansion
+- Removed outdated flat files (`docs/01-vision-and-pillars.md`, `docs/02-core-loop.md`, `docs/09-multiplayer-structure.md`, `docs/10-bots-and-ai.md`, and others) that were superseded by the thematic folder structure.
+- Expanded `docs/borders/illegal-routes.md` with full current rules (player-built tunnels/bribes/openings, 2–3× cost, discovery risk, supporting role).
+- Expanded `docs/borders/border-movement.md` with full diplomatic/military rules plus connection to the small hostage negotiation mechanic on buffer captures.
+- Updated root `README.md` to reflect the current single-match structure, optional blocs, hybrid time, and proper folder links.
+- **Rationale**: Eliminate conflicting outdated documentation and ensure detailed, current rules live in the correct thematic files.
+
 ### Documentation sync — multiplayer, economy, bots, citizens
 - Updated `docs/multiplayer/README.md` to reflect fixed single territory size (~50% smaller than WRSR) and hybrid active/offline time system (instead of the old fixed 1 day = 6 months continuous real-time model). Added inactive player rules (limited self-sufficiency mode → full bot after 5 real days).
 - Updated `docs/economy/README.md` with refined helicopter/airlift rules (~3× market price, small volume, requires actual aircraft ownership).
