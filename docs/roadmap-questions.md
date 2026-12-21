@@ -20,11 +20,19 @@ Rules:
 These define the overall shape of the game. Almost everything else depends on them.
 
 ### 1.1 Victory conditions
-**Status:** Open
+**Status:** In discussion
 
-**Context:** Matches run in real time (1 real day = 6 in-game months), start with ≥3 players, up to 15 total, and can continue for a long time.
+**Direction from user (2026-12-21):**
+Victory is mandatory. There must be something to aim for. However, it should be long-term and somewhat “ephemeral” — not a quick or purely military domination. Needs further discussion on what to tie it to (economy, borders, loyalty, etc.).
 
-**Question:** Should a match have a clear ending condition (victory points, domination, time limit, or combination), or is it a pure ongoing sandbox where players just measure success by economic strength, controlled customs, and soft goals?
+**Proposals under discussion:**
+- A. Economic dominance (sustained self-sufficiency + surplus + customs control).
+- B. Border control (all own customs + several foreign ones).
+- C. Ideological / bloc-based (long membership + tasks + high loyalty).
+- D. Combination: must hold two of three conditions (economy + customs + loyalty) for a long period.
+- E. Soft timed match: fixed duration, highest combined score wins.
+
+**Question:** Which direction (or combination) feels right?
 
 ### 1.2 Match duration
 **Status:** Open
