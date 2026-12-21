@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Bot opinion formation after year 2
+- For the first 2 years, bots simply develop themselves and treat all neighbors neutrally.
+- After year 2, opinion toward a specific neighbor is formed based on the interactions that occurred during those 2 years (if any).
+- If there was little or no interaction, opinion forms with a random probability component.
+- Strong local factors that influence opinion: events in the buffer zone and the nature of trade relations.
+- Global factors also matter. Example: if the bot is in one bloc and the player is in the opposing bloc, and the player’s bloc mates begin military actions against the bot’s bloc mates elsewhere on the map, the bot’s attitude toward the player should shift accordingly (creating pressure to act against the player even if direct relations were previously neutral).
+- **Rationale**: Makes bot behavior feel grounded in actual interaction history and wider geopolitical pressure rather than purely random or fixed personalities.
+
 ### Propaganda and tourism
 - **Propaganda** is an important mechanic for managing the moods and sentiments of the population.
 - **Internal propaganda**: Strong influence. Can turn the population against a neighbor so that military operations are justified and supported by the people. Can also promote or discourage specific activities (e.g. sports — either encouraging sports development or reducing interest to lower spending on sports facilities).
