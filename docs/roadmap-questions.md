@@ -185,7 +185,21 @@ Needs should be important enough that the player must pay attention to them, but
 ### 3.5 Bot decision-making details after year 2
 ### 3.6 Inactive player replacement rules
 ### 3.7 Helicopter airlift exact costs and limits
-### 3.8 Laws system (new)
+### 3.8 Laws system
+**Status:** Direction set (detailed design deferred to end)
+
+**General direction (2026-12-21):**
+
+Laws are a full-fledged, mandatory mechanic that must significantly influence the game. Detailed design is deferred until most other systems are defined so laws can be properly tied to existing mechanics.
+
+Core structure:
+- Laws for **internal policy** and **external policy**.
+- Internal laws are subdivided by domain (e.g. healthcare, military — mobilization, martial law, etc.). Many laws are expected.
+- The player must pass a law periodically (some law must be adopted or rejected within a set period).
+- Society reacts to each law based on current overall satisfaction/happiness.
+- Laws affect multiple systems (loyalty, economy, military readiness, migration, relations with neighbors, etc.).
+
+Detailed list of laws, exact effects, costs, and interaction with other systems will be designed later.
 
 ---
 
@@ -219,3 +233,4 @@ Needs should be important enough that the player must pay attention to them, but
 - Military: infantry equipment focus (helmets, armor, rifles), light support (mortars, grenade launchers), vehicle modifications, mines/grenades. No tanks. Local or ally production only.
 - Logistics: meaningful production chains and modular factories, but no heavy micro-management of conveyors, water, or sewage.
 - Citizen needs: basic and logical (medicine, safety, supply of food/clothes, etc.). Migration is mandatory and cannot be fully stopped (illegal crossing possible; legal crossing restricted by laws).
+- Laws: mandatory full mechanic (internal + external policy). Society reacts based on satisfaction. Detailed design deferred to the end.
