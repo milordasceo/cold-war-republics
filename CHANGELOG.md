@@ -5,6 +5,13 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Propaganda and tourism
+- **Propaganda** is an important mechanic for managing the moods and sentiments of the population.
+- **Internal propaganda**: Strong influence. Can turn the population against a neighbor so that military operations are justified and supported by the people. Can also promote or discourage specific activities (e.g. sports — either encouraging sports development or reducing interest to lower spending on sports facilities).
+- **External propaganda**: Exists but has weaker influence. Requires an existing connection with the neighbor. Only works if the neighbor does not have a law banning foreign broadcasting. Can modestly affect the mood of the neighbor’s population.
+- **Tourism** is a full mechanic of the game. Players can develop tourism and increase tourist attractiveness for neighbors and more broadly across the map. Creates economic and social effects.
+- **Rationale**: Gives the player meaningful tools to shape internal public opinion and limited external influence, while making tourism a developed economic and diplomatic option.
+
 ### Hostage / coercion mechanics
 - Small, supporting hostage mechanic tied to capturing buildings in the buffer zone.
 - When armed forces capture a building in the buffer, the workers present are automatically taken as hostages. Workers do not meaningfully resist armed personnel (regardless of equipment level).
