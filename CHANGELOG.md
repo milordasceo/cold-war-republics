@@ -5,6 +5,12 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Reconnaissance & military development
+- Military development (including reconnaissance) is neither trivial nor extremely hard. It requires progressing through defined stages.
+- Baseline visibility beyond the buffer shows **schematic information only**: locations, building types, and production. Full graphical rendering of neighbor buildings is not shown (performance reasons).
+- Space reconnaissance (satellites) is only available when a bloc can launch rockets into space. Satellite development is a joint bloc project and cannot be done solo.
+- **Rationale**: Keeps reconnaissance useful without overloading performance or making advanced intelligence too easy to obtain alone.
+
 ### Blocs — optional; solo victory supported
 - Blocs are **optional**. Players are not required to join a bloc.
 - Players can trade with both sides (or any combination of neighbors) and maintain normal relations with everyone.
