@@ -95,7 +95,17 @@ Level 1 foundational questions are now all direction-set. Details will be refine
 To be asked only after Level 1 is closed.
 
 ### 2.1 Technology & research
-How does the technology tree work? Is research time-based, resource-based, or both? Does bloc membership unlock or restrict technologies?
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+- Technologies unlock only after constructing specific technology-related buildings (not just universities).
+- Universities are primarily for higher education and internal development technologies.
+- Some technologies can only be developed jointly (with other players or bots). Certain advanced technologies cannot be obtained solo. This creates an interaction hook.
+- All research costs money/resources. Progress speed depends on the number of educated people in the republic.
+- For joint research: participants contribute money. More funding accelerates progress.
+- Research is sequential. You cannot start advanced technologies (e.g. nuclear) without the required prerequisites (e.g. uranium mining capability).
+- Even internal technologies can be accelerated and made slightly cheaper by cooperating with an ally who already has the relevant prerequisite technology. However, free unlimited technology sharing is not allowed — cooperation gives a moderate benefit, not an overpowered shortcut.
 
 ### 2.2 Military units and capabilities
 What concrete military units exist beyond border forces and strongpoints? What can they actually do (block roads, capture buildings, raid, hold ground)?
@@ -149,3 +159,4 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 - Blocs are optional. Non-alignment is fully supported.
 - Reconnaissance: schematic only at baseline; space recon requires joint bloc project.
 - Late game: escalating Cold War pressure and increasing military presence starting from year 2–3. Game does not become pure military strategy.
+- Technology: requires specific buildings, costs money, sequential prerequisites, some tech only joint, moderate benefit from ally cooperation without free full sharing.
