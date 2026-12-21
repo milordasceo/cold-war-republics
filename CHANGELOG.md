@@ -5,6 +5,14 @@ Newest entries at the top.
 
 ## 2026-12-21
 
+### Hostage / coercion mechanics
+- Small, supporting hostage mechanic tied to capturing buildings in the buffer zone.
+- When armed forces capture a building in the buffer, the workers present are automatically taken as hostages. Workers do not meaningfully resist armed personnel (regardless of equipment level).
+- After capture, a negotiation phase begins with the opposing player.
+- Possible terms for releasing hostages (examples): border adjustment / redesignation, returning the building, payment in resources or money, obligations (e.g. not exporting a certain resource for a period).
+- To make buffer captures worthwhile, the buffer zone always contains at least one important shared resource. The deposit can run across the border line (available to both sides). It is significantly cheaper and more efficient to extract and process locally than to buy on the market.
+- **Rationale**: Adds a realistic, limited negotiation layer to buffer captures without creating a large new system, while giving a clear reason to contest buffer buildings.
+
 ### Illegal routes and smuggling
 - Illegal routes are player-initiated constructions, not something citizens build themselves for migration (citizen illegal crossing is a separate probability-based process).
 - Player can build illegal routes, primarily tunnels. Other options: bribing customs officials or creating camouflaged openings in the border fence.
