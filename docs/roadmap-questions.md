@@ -164,7 +164,15 @@ Needs should be important enough that the player must pay attention to them, but
 **Note:** A dedicated laws system is required and should be discussed as a separate topic.
 
 ### 2.5 Map generation constraints
-What are the hard rules for map generation to guarantee 3–5 borders per republic while supporting two territory sizes?
+**Status:** Direction set
+
+**Decision (2026-12-21):**
+
+- All republics have the **same territory size**: approximately 50% smaller than a standard *Workers & Resources: Soviet Republic* map. Variable sizes cancelled — WRSR maps are too large.
+- Map generation must guarantee every republic has **between 3 and 5 borders** with neighboring republics.
+- Up to 15 participants (humans + bots) on one shared map.
+- Territories are roughly equal in area. Layout can be generated via Voronoi / irregular polygon division or a constrained grid so that no republic is isolated or has extreme neighbor counts.
+- Starting positions should be comparable (no systematic center advantage).
 
 ---
 
@@ -195,7 +203,7 @@ What are the hard rules for map generation to guarantee 3–5 borders per republ
 
 - No global meta-layer. Single match only.
 - Up to 15 participants, 3–5 borders each.
-- Territory sizes: Medium (−50% WRSR), Large (−20% WRSR).
+- Territory size: fixed, 50% smaller than standard WRSR map for all republics.
 - Match starts at ≥3 humans. Late join window: 5 real days.
 - Early trade terms fixed for 1–3 years. Expensive helicopter emergency supply.
 - Fixed workplaces desired if performance allows.
